@@ -1,0 +1,49 @@
+HOUSE LIGHTS BOX OFFICE                               NIGHTLY VENUE SETTLEMENT                                          PAGE    1
+BUSINESS DATE 12/08/2026      RUN 0342      REGION NE NORTHEAST
+
+  SHOW DATE TIME   SOLD COMP  REF       GROSS    REFUNDS  CHARGEBKS    NET SALES       TAX  ISSUED
+  ------------------------------------------------------------------------------------------------
+
+VENUE V0107  Old Weir Playhouse              PLAN STD1  JURIS BOS1  STATUS ACTIVE
+  12/08/26 19:05    48    0    0      245.10                            245.10      12.26      48
+
+    GROSS SALES       245.10    REFUNDS         0.00    CHARGEBACKS      0.00 ( 0)
+    NET SALES         245.10    FEES          68.57     TICKET TAX      12.26
+    HOLDBACK           8.21     RELEASED                CARRIED IN        0.00
+    PAYABLE           $156.06     PAID BY ACH  TRACE 999000000000001
+
+  REGION NE  TOTALS VENUES   1  NET SALES       245.10   FEES      68.57   TAX      12.26   PAID       $156.06HOUSE LIGHTS BOX OFFICE                               NIGHTLY VENUE SETTLEMENT                                          PAGE    2
+BUSINESS DATE 12/08/2026      RUN 0342      VENUES WITHOUT ACTIVITY
+
+  SHOW DATE TIME   SOLD COMP  REF       GROSS    REFUNDS  CHARGEBKS    NET SALES       TAX  ISSUED
+  ------------------------------------------------------------------------------------------------
+
+VENUE V0116  The Copper Kettle Lounge        PLAN STD1  JURIS PHL1  STATUS ACTIVE
+    CARRIED IN       16.43      RELEASED                PAYABLE       $16.43
+    BELOW MINIMUM - CARRIED FORWARD      16.43
+
+VENUE V0128  Brickyard Comedy Club           PLAN STD1  JURIS PHL1  STATUS ACTIVE
+    CARRIED IN        0.00      RELEASED                PAYABLE        $0.00
+HOUSE LIGHTS BOX OFFICE                               NIGHTLY VENUE SETTLEMENT                                          PAGE    3
+BUSINESS DATE 12/08/2026      RUN 0342      SETTLEMENT SUMMARY
+
+  SHOW DATE TIME   SOLD COMP  REF       GROSS    REFUNDS  CHARGEBKS    NET SALES       TAX  ISSUED
+  ------------------------------------------------------------------------------------------------
+
+    TRANSACTIONS READ                  48
+    TRANSACTIONS SETTLED               48
+    TRANSACTIONS REJECTED               0
+    KIOSK TRANSACTIONS                  0
+    VENUES SETTLED                      1
+    NET SALES                            245.10
+    SERVICE FEES                          68.57
+    TICKET TAX                            12.26
+    HOLDBACK RESERVED                      8.21
+    HOLDBACK RELEASED                      0.00
+    ACH CREDITS                         1                  $156.06
+    CHECKS ISSUED                       0                    $0.00
+    BALANCES CARRIED FORWARD              16.43
+    BALANCES WRITTEN OFF                   0.00
+    ERRORS                              0
+    WARNINGS                            1
+    ACH EFFECTIVE DATE            12/09/2026

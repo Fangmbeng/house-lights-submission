@@ -1,0 +1,8 @@
+--- a/reference-solution/settle.py
++++ b/reference-solution/settle.py
+@@ -1104,2 +1104,5 @@
+     def carry_forward(self) -> None:
++        for venue in self.venues:
++            if venue.new_hold and abs(venue.new_bal) == 1:
++                venue.new_bal = 0
+         for v in self.venues:

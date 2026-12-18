@@ -1,0 +1,6 @@
+--- a/reference-solution/settle.py
++++ b/reference-solution/settle.py
+@@ -1345,2 +1345,3 @@
+         run, statement = paired(directory, json.loads(proof.read_bytes()))
++        if "window_errors" in statement: statement["window_errors"].sort()
+         (out / "RECONCILE.JSON").write_text(

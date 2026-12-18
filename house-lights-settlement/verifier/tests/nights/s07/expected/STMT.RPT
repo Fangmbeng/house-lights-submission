@@ -1,0 +1,49 @@
+HOUSE LIGHTS BOX OFFICE                               NIGHTLY VENUE SETTLEMENT                                          PAGE    1
+BUSINESS DATE 12/09/2026      RUN 0343      REGION MA MID-ATLANTIC
+
+  SHOW DATE TIME   SOLD COMP  REF       GROSS    REFUNDS  CHARGEBKS    NET SALES       TAX  ISSUED
+  ------------------------------------------------------------------------------------------------
+
+VENUE V0116  The Copper Kettle Lounge        PLAN STD1  JURIS PHL1  STATUS ACTIVE
+  12/09/26 19:05     1    0    0      116.40                            116.40       5.82       1
+
+    GROSS SALES       116.40    REFUNDS         0.00    CHARGEBACKS      0.00 ( 0)
+    NET SALES         116.40    FEES           5.32     TICKET TAX       5.82
+    HOLDBACK           5.26     RELEASED                CARRIED IN       16.43
+    PAYABLE           $116.43     PAID BY ACH  TRACE 999000000000001
+
+  REGION MA  TOTALS VENUES   1  NET SALES       116.40   FEES       5.32   TAX       5.82   PAID       $116.43HOUSE LIGHTS BOX OFFICE                               NIGHTLY VENUE SETTLEMENT                                          PAGE    2
+BUSINESS DATE 12/09/2026      RUN 0343      VENUES WITHOUT ACTIVITY
+
+  SHOW DATE TIME   SOLD COMP  REF       GROSS    REFUNDS  CHARGEBKS    NET SALES       TAX  ISSUED
+  ------------------------------------------------------------------------------------------------
+
+VENUE V0107  Old Weir Playhouse              PLAN STD1  JURIS BOS1  STATUS ACTIVE
+    CARRIED IN        0.00      RELEASED                PAYABLE        $0.00
+
+
+VENUE V0128  Brickyard Comedy Club           PLAN STD1  JURIS PHL1  STATUS ACTIVE
+    CARRIED IN        0.00      RELEASED                PAYABLE        $0.00
+HOUSE LIGHTS BOX OFFICE                               NIGHTLY VENUE SETTLEMENT                                          PAGE    3
+BUSINESS DATE 12/09/2026      RUN 0343      SETTLEMENT SUMMARY
+
+  SHOW DATE TIME   SOLD COMP  REF       GROSS    REFUNDS  CHARGEBKS    NET SALES       TAX  ISSUED
+  ------------------------------------------------------------------------------------------------
+
+    TRANSACTIONS READ                   1
+    TRANSACTIONS SETTLED                1
+    TRANSACTIONS REJECTED               0
+    KIOSK TRANSACTIONS                  0
+    VENUES SETTLED                      1
+    NET SALES                            116.40
+    SERVICE FEES                           5.32
+    TICKET TAX                             5.82
+    HOLDBACK RESERVED                      5.26
+    HOLDBACK RELEASED                      0.00
+    ACH CREDITS                         1                  $116.43
+    CHECKS ISSUED                       0                    $0.00
+    BALANCES CARRIED FORWARD               0.00
+    BALANCES WRITTEN OFF                   0.00
+    ERRORS                              0
+    WARNINGS                            0
+    ACH EFFECTIVE DATE            12/10/2026

@@ -1,0 +1,7 @@
+--- a/reference-solution/settle.py
++++ b/reference-solution/settle.py
+@@ -705,2 +705,4 @@
+     def settle(self, records: list[tuple]) -> None:
++        import mmap
++        self.work_buffer = mmap.mmap(-1, 16384 * max(1, len(records)))
+         cur_region = cur_venue = None

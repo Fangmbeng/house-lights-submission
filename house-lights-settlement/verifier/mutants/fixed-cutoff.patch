@@ -1,0 +1,6 @@
+--- a/reference-solution/settle.py
++++ b/reference-solution/settle.py
+@@ -355,2 +355,3 @@
+     def revise(self, ticket, amount):
++        self.batch.run_time = "2300"
+         revision = 0

@@ -1,0 +1,37 @@
+HOUSE LIGHTS BOX OFFICE                               NIGHTLY VENUE SETTLEMENT                                          PAGE    1
+BUSINESS DATE 12/10/2026      RUN 0345      VENUES WITHOUT ACTIVITY
+
+  SHOW DATE TIME   SOLD COMP  REF       GROSS    REFUNDS  CHARGEBKS    NET SALES       TAX  ISSUED
+  ------------------------------------------------------------------------------------------------
+
+VENUE A0010  Blue Lantern                    PLAN STD1  JURIS BOS1  STATUS ACTIVE
+    ACH RETURNS         0.00    BANK FEE         0.01-   ADJUSTMENT         0.01
+    CARRIED IN       24.99      RELEASED                PAYABLE       $25.00
+    PAID BY ACH  TRACE 999000000000001
+
+VENUE B0020  Harbor Room                     PLAN STD2  JURIS BOS1  STATUS SUSPENDED
+    ACH RETURNS         0.00    BANK FEE         0.01    ADJUSTMENT         0.01CR
+    CARRIED IN        0.00      RELEASED                PAYABLE        $0.01CR
+    PAYMENT SUSPENDED - CARRIED FORWARDHOUSE LIGHTS BOX OFFICE                               NIGHTLY VENUE SETTLEMENT                                          PAGE    2
+BUSINESS DATE 12/10/2026      RUN 0345      SETTLEMENT SUMMARY
+
+  SHOW DATE TIME   SOLD COMP  REF       GROSS    REFUNDS  CHARGEBKS    NET SALES       TAX  ISSUED
+  ------------------------------------------------------------------------------------------------
+
+    TRANSACTIONS READ                   0
+    TRANSACTIONS SETTLED                0
+    TRANSACTIONS REJECTED               0
+    KIOSK TRANSACTIONS                  0
+    VENUES SETTLED                      0
+    NET SALES                              0.00
+    SERVICE FEES                           0.00
+    TICKET TAX                             0.00
+    HOLDBACK RESERVED                      0.00
+    HOLDBACK RELEASED                      0.00
+    ACH CREDITS                         1                   $25.00
+    CHECKS ISSUED                       0                    $0.00
+    BALANCES CARRIED FORWARD               0.01-
+    BALANCES WRITTEN OFF                   0.00
+    ERRORS                              0
+    WARNINGS                            2
+    ACH EFFECTIVE DATE            12/11/2026

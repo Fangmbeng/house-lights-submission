@@ -1,0 +1,34 @@
+schema_version = "1"
+
+[metadata]
+id        = "house-lights-settlement"
+version   = 15
+title     = "Reconcile returned payments across a festival"
+profile   = "greenfield"
+category  = "new_project"
+languages = ["python", "cobol"]
+
+[task]
+timeout_sec = 3600
+env         = []
+
+[task.environment]
+dockerfile = "environment/Dockerfile"
+workdir    = "/work/candidate"
+network    = "gateway-only"
+cpus       = 2
+memory     = "4g"
+
+[commands]
+verify = "python3 verifier/tests/run_tests.py"
+
+[verifier]
+type          = "tests"
+timeout_sec   = 2700
+network       = "none"
+deterministic = true
+
+[verifier.environment]
+dockerfile = "environment/verifier.Dockerfile"
+cpus       = 2
+memory     = "2g"

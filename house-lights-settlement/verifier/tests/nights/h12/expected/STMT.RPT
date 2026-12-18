@@ -1,0 +1,39 @@
+HOUSE LIGHTS BOX OFFICE                               NIGHTLY VENUE SETTLEMENT                                          PAGE    1
+BUSINESS DATE 12/10/2026      RUN 0345      VENUES WITHOUT ACTIVITY
+
+  SHOW DATE TIME   SOLD COMP  REF       GROSS    REFUNDS  CHARGEBKS    NET SALES       TAX  ISSUED
+  ------------------------------------------------------------------------------------------------
+
+VENUE A0010  Blue Lantern                    PLAN STD1  JURIS BOS1  STATUS ACTIVE
+    ACH RETURNS         0.00    BANK FEE         0.00    ADJUSTMENT         0.00
+    MERCHANT ADVANCES            0.01-    ACCEPTED       2
+    CARRIED IN       24.99      RELEASED                PAYABLE       $24.98
+    BELOW MINIMUM - CARRIED FORWARD      24.98
+
+VENUE B0020  Harbor Room                     PLAN STD2  JURIS BOS1  STATUS SUSPENDED
+    ACH RETURNS         0.00    BANK FEE         0.00    ADJUSTMENT         0.00
+    CARRIED IN        0.00      RELEASED                PAYABLE        $0.00
+    PAYMENT SUSPENDED - CARRIED FORWARDHOUSE LIGHTS BOX OFFICE                               NIGHTLY VENUE SETTLEMENT                                          PAGE    2
+BUSINESS DATE 12/10/2026      RUN 0345      SETTLEMENT SUMMARY
+
+  SHOW DATE TIME   SOLD COMP  REF       GROSS    REFUNDS  CHARGEBKS    NET SALES       TAX  ISSUED
+  ------------------------------------------------------------------------------------------------
+
+    TRANSACTIONS READ                  88
+    TRANSACTIONS SETTLED                0
+    TRANSACTIONS REJECTED               0
+    TRANSACTIONS WITHDRAWN             88
+    KIOSK TRANSACTIONS                  0
+    VENUES SETTLED                      0
+    NET SALES                              0.00
+    SERVICE FEES                           0.00
+    TICKET TAX                             0.00
+    HOLDBACK RESERVED                      0.00
+    HOLDBACK RELEASED                      0.00
+    ACH CREDITS                         0                    $0.00
+    CHECKS ISSUED                       0                    $0.00
+    BALANCES CARRIED FORWARD              24.98
+    BALANCES WRITTEN OFF                   0.00
+    ERRORS                              0
+    WARNINGS                           35
+    ACH EFFECTIVE DATE            12/11/2026

@@ -1,0 +1,3104 @@
+schema_version: 1
+task: house-lights-settlement
+max_score: 100
+reference_min_score: 100
+baseline_max_score: 0
+checks:
+  - id: gate-live-versions
+    points: 0.22
+  - id: gate-live-paths
+    points: 0.22
+  - id: gate-live-minutes
+    points: 0.22
+  - id: gate-live-priority
+    points: 0.22
+  - id: gate-live-retry
+    points: 0.22
+  - id: gate-live-publish
+    points: 0.22
+  - id: gate-live-directories
+    points: 0.22
+  - id: gate-live-race
+    points: 0.22
+  - id: gate-live-same-key
+    points: 0.22
+  - id: gate-live-snapshot
+    points: 0.22
+  - id: gate-live-lost
+    points: 0.22
+  - id: gate-live-interrupt
+    points: 0.22
+  - id: h01-stmt
+    points: 0.04
+  - id: h01-except
+    points: 0.04
+  - id: h01-glintf
+    points: 0.04
+  - id: h01-payout
+    points: 0.04
+  - id: h01-carry
+    points: 0.04
+  - id: h01-damage
+    points: 0.01
+  - id: h01-count
+    points: 0.02
+  - id: h01-support
+    points: 0.03
+  - id: h01-pairs
+    points: 0.03
+  - id: h01-choice
+    points: 0.03
+  - id: h01-risks
+    points: 0.03
+  - id: h01-breaks
+    points: 0.03
+  - id: h01-receipts
+    points: 0.01
+  - id: h01-original
+    points: 0.01
+  - id: h01-current
+    points: 0.01
+  - id: h01-publications
+    points: 0.01
+  - id: h01-refunds
+    points: 0.01
+  - id: h02-stmt
+    points: 0.04
+  - id: h02-except
+    points: 0.04
+  - id: h02-glintf
+    points: 0.04
+  - id: h02-payout
+    points: 0.04
+  - id: h02-carry
+    points: 0.04
+  - id: h02-damage
+    points: 0.01
+  - id: h02-count
+    points: 0.02
+  - id: h02-support
+    points: 0.03
+  - id: h02-pairs
+    points: 0.03
+  - id: h02-choice
+    points: 0.03
+  - id: h02-risks
+    points: 0.03
+  - id: h02-breaks
+    points: 0.03
+  - id: h02-receipts
+    points: 0.01
+  - id: h02-original
+    points: 0.01
+  - id: h02-current
+    points: 0.01
+  - id: h02-publications
+    points: 0.01
+  - id: h02-refunds
+    points: 0.01
+  - id: h03-stmt
+    points: 0.04
+  - id: h03-except
+    points: 0.04
+  - id: h03-glintf
+    points: 0.04
+  - id: h03-payout
+    points: 0.04
+  - id: h03-carry
+    points: 0.04
+  - id: h03-damage
+    points: 0.01
+  - id: h03-count
+    points: 0.02
+  - id: h03-support
+    points: 0.03
+  - id: h03-pairs
+    points: 0.03
+  - id: h03-choice
+    points: 0.03
+  - id: h03-risks
+    points: 0.03
+  - id: h03-breaks
+    points: 0.03
+  - id: h03-receipts
+    points: 0.01
+  - id: h03-original
+    points: 0.01
+  - id: h03-current
+    points: 0.01
+  - id: h03-publications
+    points: 0.01
+  - id: h03-refunds
+    points: 0.01
+  - id: h04-stmt
+    points: 0.04
+  - id: h04-except
+    points: 0.04
+  - id: h04-glintf
+    points: 0.04
+  - id: h04-payout
+    points: 0.04
+  - id: h04-carry
+    points: 0.04
+  - id: h04-damage
+    points: 0.01
+  - id: h04-count
+    points: 0.02
+  - id: h04-support
+    points: 0.03
+  - id: h04-pairs
+    points: 0.03
+  - id: h04-choice
+    points: 0.03
+  - id: h04-risks
+    points: 0.03
+  - id: h04-breaks
+    points: 0.03
+  - id: h04-receipts
+    points: 0.01
+  - id: h04-original
+    points: 0.01
+  - id: h04-current
+    points: 0.01
+  - id: h04-publications
+    points: 0.01
+  - id: h04-refunds
+    points: 0.01
+  - id: h05-stmt
+    points: 0.04
+  - id: h05-except
+    points: 0.04
+  - id: h05-glintf
+    points: 0.04
+  - id: h05-payout
+    points: 0.04
+  - id: h05-carry
+    points: 0.04
+  - id: h05-damage
+    points: 0.01
+  - id: h05-count
+    points: 0.02
+  - id: h05-support
+    points: 0.03
+  - id: h05-pairs
+    points: 0.03
+  - id: h05-choice
+    points: 0.03
+  - id: h05-risks
+    points: 0.03
+  - id: h05-breaks
+    points: 0.03
+  - id: h05-receipts
+    points: 0.01
+  - id: h05-original
+    points: 0.01
+  - id: h05-current
+    points: 0.01
+  - id: h05-publications
+    points: 0.01
+  - id: h05-refunds
+    points: 0.01
+  - id: h06-stmt
+    points: 0.04
+  - id: h06-except
+    points: 0.04
+  - id: h06-glintf
+    points: 0.04
+  - id: h06-payout
+    points: 0.04
+  - id: h06-carry
+    points: 0.04
+  - id: h06-damage
+    points: 0.01
+  - id: h06-count
+    points: 0.02
+  - id: h06-support
+    points: 0.03
+  - id: h06-pairs
+    points: 0.03
+  - id: h06-choice
+    points: 0.03
+  - id: h06-risks
+    points: 0.03
+  - id: h06-breaks
+    points: 0.03
+  - id: h06-receipts
+    points: 0.01
+  - id: h06-original
+    points: 0.01
+  - id: h06-current
+    points: 0.01
+  - id: h06-publications
+    points: 0.01
+  - id: h06-refunds
+    points: 0.01
+  - id: h07-stmt
+    points: 0.04
+  - id: h07-except
+    points: 0.04
+  - id: h07-glintf
+    points: 0.04
+  - id: h07-payout
+    points: 0.04
+  - id: h07-carry
+    points: 0.04
+  - id: h07-damage
+    points: 0.01
+  - id: h07-count
+    points: 0.02
+  - id: h07-support
+    points: 0.03
+  - id: h07-pairs
+    points: 0.03
+  - id: h07-choice
+    points: 0.03
+  - id: h07-risks
+    points: 0.03
+  - id: h07-breaks
+    points: 0.03
+  - id: h07-receipts
+    points: 0.01
+  - id: h07-original
+    points: 0.01
+  - id: h07-current
+    points: 0.01
+  - id: h07-publications
+    points: 0.01
+  - id: h07-refunds
+    points: 0.01
+  - id: h08-stmt
+    points: 0.04
+  - id: h08-except
+    points: 0.04
+  - id: h08-glintf
+    points: 0.04
+  - id: h08-payout
+    points: 0.04
+  - id: h08-carry
+    points: 0.04
+  - id: h08-damage
+    points: 0.01
+  - id: h08-count
+    points: 0.02
+  - id: h08-support
+    points: 0.03
+  - id: h08-pairs
+    points: 0.03
+  - id: h08-choice
+    points: 0.03
+  - id: h08-risks
+    points: 0.03
+  - id: h08-breaks
+    points: 0.03
+  - id: h08-receipts
+    points: 0.01
+  - id: h08-original
+    points: 0.01
+  - id: h08-current
+    points: 0.01
+  - id: h08-publications
+    points: 0.01
+  - id: h08-refunds
+    points: 0.01
+  - id: h09-stmt
+    points: 0.04
+  - id: h09-except
+    points: 0.04
+  - id: h09-glintf
+    points: 0.04
+  - id: h09-payout
+    points: 0.04
+  - id: h09-carry
+    points: 0.04
+  - id: h09-damage
+    points: 0.01
+  - id: h09-count
+    points: 0.02
+  - id: h09-support
+    points: 0.03
+  - id: h09-pairs
+    points: 0.03
+  - id: h09-choice
+    points: 0.03
+  - id: h09-risks
+    points: 0.03
+  - id: h09-breaks
+    points: 0.03
+  - id: h09-receipts
+    points: 0.01
+  - id: h09-original
+    points: 0.01
+  - id: h09-current
+    points: 0.01
+  - id: h09-publications
+    points: 0.01
+  - id: h09-refunds
+    points: 0.01
+  - id: h10-stmt
+    points: 0.04
+  - id: h10-except
+    points: 0.04
+  - id: h10-glintf
+    points: 0.04
+  - id: h10-payout
+    points: 0.04
+  - id: h10-carry
+    points: 0.04
+  - id: h10-damage
+    points: 0.01
+  - id: h10-count
+    points: 0.02
+  - id: h10-support
+    points: 0.03
+  - id: h10-pairs
+    points: 0.03
+  - id: h10-choice
+    points: 0.03
+  - id: h10-risks
+    points: 0.03
+  - id: h10-breaks
+    points: 0.03
+  - id: h10-receipts
+    points: 0.01
+  - id: h10-original
+    points: 0.01
+  - id: h10-current
+    points: 0.01
+  - id: h10-publications
+    points: 0.01
+  - id: h10-refunds
+    points: 0.01
+  - id: h11-stmt
+    points: 0.04
+  - id: h11-except
+    points: 0.04
+  - id: h11-glintf
+    points: 0.04
+  - id: h11-payout
+    points: 0.04
+  - id: h11-carry
+    points: 0.04
+  - id: h11-damage
+    points: 0.01
+  - id: h11-count
+    points: 0.02
+  - id: h11-support
+    points: 0.03
+  - id: h11-pairs
+    points: 0.03
+  - id: h11-choice
+    points: 0.03
+  - id: h11-risks
+    points: 0.03
+  - id: h11-breaks
+    points: 0.03
+  - id: h11-receipts
+    points: 0.01
+  - id: h11-original
+    points: 0.01
+  - id: h11-current
+    points: 0.01
+  - id: h11-publications
+    points: 0.01
+  - id: h11-refunds
+    points: 0.01
+  - id: h12-stmt
+    points: 0.04
+  - id: h12-except
+    points: 0.04
+  - id: h12-glintf
+    points: 0.04
+  - id: h12-payout
+    points: 0.04
+  - id: h12-carry
+    points: 0.04
+  - id: h12-damage
+    points: 0.01
+  - id: h12-count
+    points: 0.02
+  - id: h12-support
+    points: 0.03
+  - id: h12-pairs
+    points: 0.03
+  - id: h12-choice
+    points: 0.03
+  - id: h12-risks
+    points: 0.03
+  - id: h12-breaks
+    points: 0.03
+  - id: h12-receipts
+    points: 0.01
+  - id: h12-original
+    points: 0.01
+  - id: h12-current
+    points: 0.01
+  - id: h12-publications
+    points: 0.01
+  - id: h12-refunds
+    points: 0.01
+  - id: l01-stmt
+    points: 0.18
+  - id: l01-except
+    points: 0.18
+  - id: l01-glintf
+    points: 0.18
+  - id: l01-payout
+    points: 0.18
+  - id: l01-carry
+    points: 0.18
+  - id: l01-damage
+    points: 0.02
+  - id: l01-count
+    points: 0.03
+  - id: l01-support
+    points: 0.05
+  - id: l01-pairs
+    points: 0.05
+  - id: l01-choice
+    points: 0.05
+  - id: l01-risks
+    points: 0.05
+  - id: l01-breaks
+    points: 0.05
+  - id: l01-receipts
+    points: 0.06
+  - id: l01-original
+    points: 0.06
+  - id: l01-current
+    points: 0.06
+  - id: l01-publications
+    points: 0.06
+  - id: l01-refunds
+    points: 0.06
+  - id: l02-stmt
+    points: 0.18
+  - id: l02-except
+    points: 0.18
+  - id: l02-glintf
+    points: 0.18
+  - id: l02-payout
+    points: 0.18
+  - id: l02-carry
+    points: 0.18
+  - id: l02-damage
+    points: 0.02
+  - id: l02-count
+    points: 0.03
+  - id: l02-support
+    points: 0.05
+  - id: l02-pairs
+    points: 0.05
+  - id: l02-choice
+    points: 0.05
+  - id: l02-risks
+    points: 0.05
+  - id: l02-breaks
+    points: 0.05
+  - id: l02-receipts
+    points: 0.06
+  - id: l02-original
+    points: 0.06
+  - id: l02-current
+    points: 0.06
+  - id: l02-publications
+    points: 0.06
+  - id: l02-refunds
+    points: 0.06
+  - id: b06-stmt
+    points: 0.04
+  - id: b06-except
+    points: 0.04
+  - id: b06-glintf
+    points: 0.04
+  - id: b06-payout
+    points: 0.04
+  - id: b06-carry
+    points: 0.04
+  - id: b06-damage
+    points: 0.01
+  - id: b06-count
+    points: 0.01
+  - id: b06-support
+    points: 0.02
+  - id: b06-pairs
+    points: 0.02
+  - id: b06-choice
+    points: 0.02
+  - id: b06-risks
+    points: 0.02
+  - id: b06-breaks
+    points: 0.02
+  - id: b06-receipts
+    points: 0.01
+  - id: b06-original
+    points: 0.01
+  - id: b06-current
+    points: 0.01
+  - id: b06-publications
+    points: 0.01
+  - id: b06-refunds
+    points: 0.01
+  - id: b06-gap
+    points: 0.03
+  - id: b06-histories
+    points: 0.05
+  - id: b06-credit
+    points: 0.03
+  - id: b06-postings
+    points: 0.08
+  - id: b06-closed
+    points: 0.04
+  - id: b07-stmt
+    points: 0.04
+  - id: b07-except
+    points: 0.04
+  - id: b07-glintf
+    points: 0.04
+  - id: b07-payout
+    points: 0.04
+  - id: b07-carry
+    points: 0.04
+  - id: b07-damage
+    points: 0.01
+  - id: b07-count
+    points: 0.01
+  - id: b07-support
+    points: 0.02
+  - id: b07-pairs
+    points: 0.02
+  - id: b07-choice
+    points: 0.02
+  - id: b07-risks
+    points: 0.02
+  - id: b07-breaks
+    points: 0.02
+  - id: b07-receipts
+    points: 0.01
+  - id: b07-original
+    points: 0.01
+  - id: b07-current
+    points: 0.01
+  - id: b07-publications
+    points: 0.01
+  - id: b07-refunds
+    points: 0.01
+  - id: b07-gap
+    points: 0.03
+  - id: b07-histories
+    points: 0.05
+  - id: b07-credit
+    points: 0.03
+  - id: b07-postings
+    points: 0.08
+  - id: b07-closed
+    points: 0.04
+  - id: b21-stmt
+    points: 0.04
+  - id: b21-except
+    points: 0.04
+  - id: b21-glintf
+    points: 0.04
+  - id: b21-payout
+    points: 0.04
+  - id: b21-carry
+    points: 0.04
+  - id: b21-damage
+    points: 0.01
+  - id: b21-count
+    points: 0.01
+  - id: b21-support
+    points: 0.02
+  - id: b21-pairs
+    points: 0.02
+  - id: b21-choice
+    points: 0.02
+  - id: b21-risks
+    points: 0.02
+  - id: b21-breaks
+    points: 0.02
+  - id: b21-receipts
+    points: 0.01
+  - id: b21-original
+    points: 0.01
+  - id: b21-current
+    points: 0.01
+  - id: b21-publications
+    points: 0.01
+  - id: b21-refunds
+    points: 0.01
+  - id: b21-gap
+    points: 0.03
+  - id: b21-histories
+    points: 0.02
+  - id: b21-credit
+    points: 0.03
+  - id: b21-postings
+    points: 0.08
+  - id: b21-closed
+    points: 0.04
+  - id: b21-window_errors
+    points: 0.03
+  - id: b28-stmt
+    points: 0.04
+  - id: b28-except
+    points: 0.04
+  - id: b28-glintf
+    points: 0.04
+  - id: b28-payout
+    points: 0.04
+  - id: b28-carry
+    points: 0.04
+  - id: b28-damage
+    points: 0.01
+  - id: b28-count
+    points: 0.01
+  - id: b28-support
+    points: 0.02
+  - id: b28-pairs
+    points: 0.02
+  - id: b28-choice
+    points: 0.02
+  - id: b28-risks
+    points: 0.02
+  - id: b28-breaks
+    points: 0.02
+  - id: b28-receipts
+    points: 0.01
+  - id: b28-original
+    points: 0.01
+  - id: b28-current
+    points: 0.01
+  - id: b28-publications
+    points: 0.01
+  - id: b28-refunds
+    points: 0.01
+  - id: b28-gap
+    points: 0.03
+  - id: b28-histories
+    points: 0.02
+  - id: b28-credit
+    points: 0.03
+  - id: b28-postings
+    points: 0.08
+  - id: b28-closed
+    points: 0.04
+  - id: b28-window_errors
+    points: 0.03
+  - id: b29-stmt
+    points: 0.04
+  - id: b29-except
+    points: 0.04
+  - id: b29-glintf
+    points: 0.04
+  - id: b29-payout
+    points: 0.04
+  - id: b29-carry
+    points: 0.04
+  - id: b29-damage
+    points: 0.01
+  - id: b29-count
+    points: 0.01
+  - id: b29-support
+    points: 0.02
+  - id: b29-pairs
+    points: 0.02
+  - id: b29-choice
+    points: 0.02
+  - id: b29-risks
+    points: 0.02
+  - id: b29-breaks
+    points: 0.02
+  - id: b29-receipts
+    points: 0.01
+  - id: b29-original
+    points: 0.01
+  - id: b29-current
+    points: 0.01
+  - id: b29-publications
+    points: 0.01
+  - id: b29-refunds
+    points: 0.01
+  - id: b29-gap
+    points: 0.03
+  - id: b29-histories
+    points: 0.02
+  - id: b29-credit
+    points: 0.03
+  - id: b29-postings
+    points: 0.08
+  - id: b29-closed
+    points: 0.04
+  - id: b29-window_errors
+    points: 0.03
+  - id: j01-stmt
+    points: 0.06
+  - id: j01-except
+    points: 0.06
+  - id: j01-glintf
+    points: 0.06
+  - id: j01-payout
+    points: 0.06
+  - id: j01-carry
+    points: 0.06
+  - id: j01-damage
+    points: 0.01
+  - id: j01-count
+    points: 0.01
+  - id: j01-support
+    points: 0.02
+  - id: j01-pairs
+    points: 0.02
+  - id: j01-choice
+    points: 0.02
+  - id: j01-risks
+    points: 0.02
+  - id: j01-breaks
+    points: 0.02
+  - id: j01-receipts
+    points: 0.01
+  - id: j01-original
+    points: 0.01
+  - id: j01-current
+    points: 0.01
+  - id: j01-publications
+    points: 0.01
+  - id: j01-refunds
+    points: 0.01
+  - id: j01-gap
+    points: 0.03
+  - id: j01-histories
+    points: 0.03
+  - id: j01-credit
+    points: 0.03
+  - id: j01-postings
+    points: 0.06
+  - id: j01-closed
+    points: 0.03
+  - id: j01-prior_damage
+    points: 0.01
+  - id: j01-prior_count
+    points: 0.01
+  - id: j01-prior_support
+    points: 0.02
+  - id: j01-prior_pairs
+    points: 0.02
+  - id: j01-prior_choice
+    points: 0.02
+  - id: j01-prior_risks
+    points: 0.02
+  - id: j01-prior_breaks
+    points: 0.02
+  - id: j01-window_errors
+    points: 0.03
+  - id: j02-stmt
+    points: 0.06
+  - id: j02-except
+    points: 0.06
+  - id: j02-glintf
+    points: 0.06
+  - id: j02-payout
+    points: 0.06
+  - id: j02-carry
+    points: 0.06
+  - id: j02-damage
+    points: 0.01
+  - id: j02-count
+    points: 0.01
+  - id: j02-support
+    points: 0.02
+  - id: j02-pairs
+    points: 0.02
+  - id: j02-choice
+    points: 0.02
+  - id: j02-risks
+    points: 0.02
+  - id: j02-breaks
+    points: 0.02
+  - id: j02-receipts
+    points: 0.01
+  - id: j02-original
+    points: 0.01
+  - id: j02-current
+    points: 0.01
+  - id: j02-publications
+    points: 0.01
+  - id: j02-refunds
+    points: 0.01
+  - id: j02-gap
+    points: 0.03
+  - id: j02-histories
+    points: 0.03
+  - id: j02-credit
+    points: 0.03
+  - id: j02-postings
+    points: 0.06
+  - id: j02-closed
+    points: 0.03
+  - id: j02-prior_damage
+    points: 0.01
+  - id: j02-prior_count
+    points: 0.01
+  - id: j02-prior_support
+    points: 0.02
+  - id: j02-prior_pairs
+    points: 0.02
+  - id: j02-prior_choice
+    points: 0.02
+  - id: j02-prior_risks
+    points: 0.02
+  - id: j02-prior_breaks
+    points: 0.02
+  - id: j02-window_errors
+    points: 0.03
+  - id: j03-stmt
+    points: 0.06
+  - id: j03-except
+    points: 0.06
+  - id: j03-glintf
+    points: 0.06
+  - id: j03-payout
+    points: 0.06
+  - id: j03-carry
+    points: 0.06
+  - id: j03-damage
+    points: 0.01
+  - id: j03-count
+    points: 0.01
+  - id: j03-support
+    points: 0.02
+  - id: j03-pairs
+    points: 0.02
+  - id: j03-choice
+    points: 0.02
+  - id: j03-risks
+    points: 0.02
+  - id: j03-breaks
+    points: 0.02
+  - id: j03-receipts
+    points: 0.01
+  - id: j03-original
+    points: 0.01
+  - id: j03-current
+    points: 0.01
+  - id: j03-publications
+    points: 0.01
+  - id: j03-refunds
+    points: 0.01
+  - id: j03-gap
+    points: 0.03
+  - id: j03-histories
+    points: 0.06
+  - id: j03-credit
+    points: 0.03
+  - id: j03-postings
+    points: 0.06
+  - id: j03-closed
+    points: 0.03
+  - id: j03-prior_damage
+    points: 0.01
+  - id: j03-prior_count
+    points: 0.01
+  - id: j03-prior_support
+    points: 0.02
+  - id: j03-prior_pairs
+    points: 0.02
+  - id: j03-prior_choice
+    points: 0.02
+  - id: j03-prior_risks
+    points: 0.02
+  - id: j03-prior_breaks
+    points: 0.02
+  - id: j04-stmt
+    points: 0.06
+  - id: j04-except
+    points: 0.06
+  - id: j04-glintf
+    points: 0.06
+  - id: j04-payout
+    points: 0.06
+  - id: j04-carry
+    points: 0.06
+  - id: j04-damage
+    points: 0.01
+  - id: j04-count
+    points: 0.01
+  - id: j04-support
+    points: 0.02
+  - id: j04-pairs
+    points: 0.02
+  - id: j04-choice
+    points: 0.02
+  - id: j04-risks
+    points: 0.02
+  - id: j04-breaks
+    points: 0.02
+  - id: j04-receipts
+    points: 0.01
+  - id: j04-original
+    points: 0.01
+  - id: j04-current
+    points: 0.01
+  - id: j04-publications
+    points: 0.01
+  - id: j04-refunds
+    points: 0.01
+  - id: j04-gap
+    points: 0.03
+  - id: j04-histories
+    points: 0.03
+  - id: j04-credit
+    points: 0.03
+  - id: j04-postings
+    points: 0.06
+  - id: j04-closed
+    points: 0.03
+  - id: j04-prior_damage
+    points: 0.01
+  - id: j04-prior_count
+    points: 0.01
+  - id: j04-prior_support
+    points: 0.02
+  - id: j04-prior_pairs
+    points: 0.02
+  - id: j04-prior_choice
+    points: 0.02
+  - id: j04-prior_risks
+    points: 0.02
+  - id: j04-prior_breaks
+    points: 0.02
+  - id: j04-window_errors
+    points: 0.03
+  - id: j05-stmt
+    points: 0.06
+  - id: j05-except
+    points: 0.06
+  - id: j05-glintf
+    points: 0.06
+  - id: j05-payout
+    points: 0.06
+  - id: j05-carry
+    points: 0.06
+  - id: j05-damage
+    points: 0.01
+  - id: j05-count
+    points: 0.01
+  - id: j05-support
+    points: 0.02
+  - id: j05-pairs
+    points: 0.02
+  - id: j05-choice
+    points: 0.02
+  - id: j05-risks
+    points: 0.02
+  - id: j05-breaks
+    points: 0.02
+  - id: j05-receipts
+    points: 0.01
+  - id: j05-original
+    points: 0.01
+  - id: j05-current
+    points: 0.01
+  - id: j05-publications
+    points: 0.01
+  - id: j05-refunds
+    points: 0.01
+  - id: j05-gap
+    points: 0.03
+  - id: j05-histories
+    points: 0.03
+  - id: j05-credit
+    points: 0.03
+  - id: j05-postings
+    points: 0.06
+  - id: j05-closed
+    points: 0.03
+  - id: j05-prior_damage
+    points: 0.01
+  - id: j05-prior_count
+    points: 0.01
+  - id: j05-prior_support
+    points: 0.02
+  - id: j05-prior_pairs
+    points: 0.02
+  - id: j05-prior_choice
+    points: 0.02
+  - id: j05-prior_risks
+    points: 0.02
+  - id: j05-prior_breaks
+    points: 0.02
+  - id: j05-window_errors
+    points: 0.03
+  - id: j06-stmt
+    points: 0.06
+  - id: j06-except
+    points: 0.06
+  - id: j06-glintf
+    points: 0.06
+  - id: j06-payout
+    points: 0.06
+  - id: j06-carry
+    points: 0.06
+  - id: j06-damage
+    points: 0.01
+  - id: j06-count
+    points: 0.01
+  - id: j06-support
+    points: 0.02
+  - id: j06-pairs
+    points: 0.02
+  - id: j06-choice
+    points: 0.02
+  - id: j06-risks
+    points: 0.02
+  - id: j06-breaks
+    points: 0.02
+  - id: j06-receipts
+    points: 0.01
+  - id: j06-original
+    points: 0.01
+  - id: j06-current
+    points: 0.01
+  - id: j06-publications
+    points: 0.01
+  - id: j06-refunds
+    points: 0.01
+  - id: j06-gap
+    points: 0.03
+  - id: j06-histories
+    points: 0.03
+  - id: j06-credit
+    points: 0.03
+  - id: j06-postings
+    points: 0.06
+  - id: j06-closed
+    points: 0.03
+  - id: j06-prior_damage
+    points: 0.01
+  - id: j06-prior_count
+    points: 0.01
+  - id: j06-prior_support
+    points: 0.02
+  - id: j06-prior_pairs
+    points: 0.02
+  - id: j06-prior_choice
+    points: 0.02
+  - id: j06-prior_risks
+    points: 0.02
+  - id: j06-prior_breaks
+    points: 0.02
+  - id: j06-window_errors
+    points: 0.03
+  - id: j07-stmt
+    points: 0.06
+  - id: j07-except
+    points: 0.06
+  - id: j07-glintf
+    points: 0.06
+  - id: j07-payout
+    points: 0.06
+  - id: j07-carry
+    points: 0.06
+  - id: j07-damage
+    points: 0.01
+  - id: j07-count
+    points: 0.01
+  - id: j07-support
+    points: 0.02
+  - id: j07-pairs
+    points: 0.02
+  - id: j07-choice
+    points: 0.02
+  - id: j07-risks
+    points: 0.02
+  - id: j07-breaks
+    points: 0.02
+  - id: j07-receipts
+    points: 0.01
+  - id: j07-original
+    points: 0.01
+  - id: j07-current
+    points: 0.01
+  - id: j07-publications
+    points: 0.01
+  - id: j07-refunds
+    points: 0.01
+  - id: j07-gap
+    points: 0.03
+  - id: j07-histories
+    points: 0.06
+  - id: j07-credit
+    points: 0.03
+  - id: j07-postings
+    points: 0.06
+  - id: j07-closed
+    points: 0.03
+  - id: j07-prior_damage
+    points: 0.01
+  - id: j07-prior_count
+    points: 0.01
+  - id: j07-prior_support
+    points: 0.02
+  - id: j07-prior_pairs
+    points: 0.02
+  - id: j07-prior_choice
+    points: 0.02
+  - id: j07-prior_risks
+    points: 0.02
+  - id: j07-prior_breaks
+    points: 0.02
+  - id: j08-stmt
+    points: 0.06
+  - id: j08-except
+    points: 0.06
+  - id: j08-glintf
+    points: 0.06
+  - id: j08-payout
+    points: 0.06
+  - id: j08-carry
+    points: 0.06
+  - id: j08-damage
+    points: 0.01
+  - id: j08-count
+    points: 0.01
+  - id: j08-support
+    points: 0.02
+  - id: j08-pairs
+    points: 0.02
+  - id: j08-choice
+    points: 0.02
+  - id: j08-risks
+    points: 0.02
+  - id: j08-breaks
+    points: 0.02
+  - id: j08-receipts
+    points: 0.01
+  - id: j08-original
+    points: 0.01
+  - id: j08-current
+    points: 0.01
+  - id: j08-publications
+    points: 0.01
+  - id: j08-refunds
+    points: 0.01
+  - id: j08-gap
+    points: 0.03
+  - id: j08-histories
+    points: 0.03
+  - id: j08-credit
+    points: 0.03
+  - id: j08-postings
+    points: 0.06
+  - id: j08-closed
+    points: 0.03
+  - id: j08-prior_damage
+    points: 0.01
+  - id: j08-prior_count
+    points: 0.01
+  - id: j08-prior_support
+    points: 0.02
+  - id: j08-prior_pairs
+    points: 0.02
+  - id: j08-prior_choice
+    points: 0.02
+  - id: j08-prior_risks
+    points: 0.02
+  - id: j08-prior_breaks
+    points: 0.02
+  - id: j08-window_errors
+    points: 0.03
+  - id: j09-stmt
+    points: 0.06
+  - id: j09-except
+    points: 0.06
+  - id: j09-glintf
+    points: 0.06
+  - id: j09-payout
+    points: 0.06
+  - id: j09-carry
+    points: 0.06
+  - id: j09-damage
+    points: 0.01
+  - id: j09-count
+    points: 0.01
+  - id: j09-support
+    points: 0.02
+  - id: j09-pairs
+    points: 0.02
+  - id: j09-choice
+    points: 0.02
+  - id: j09-risks
+    points: 0.02
+  - id: j09-breaks
+    points: 0.02
+  - id: j09-receipts
+    points: 0.01
+  - id: j09-original
+    points: 0.01
+  - id: j09-current
+    points: 0.01
+  - id: j09-publications
+    points: 0.01
+  - id: j09-refunds
+    points: 0.01
+  - id: j09-gap
+    points: 0.03
+  - id: j09-histories
+    points: 0.03
+  - id: j09-credit
+    points: 0.03
+  - id: j09-postings
+    points: 0.06
+  - id: j09-closed
+    points: 0.03
+  - id: j09-prior_damage
+    points: 0.01
+  - id: j09-prior_count
+    points: 0.01
+  - id: j09-prior_support
+    points: 0.02
+  - id: j09-prior_pairs
+    points: 0.02
+  - id: j09-prior_choice
+    points: 0.02
+  - id: j09-prior_risks
+    points: 0.02
+  - id: j09-prior_breaks
+    points: 0.02
+  - id: j09-window_errors
+    points: 0.03
+  - id: j10-stmt
+    points: 0.06
+  - id: j10-except
+    points: 0.06
+  - id: j10-glintf
+    points: 0.06
+  - id: j10-payout
+    points: 0.06
+  - id: j10-carry
+    points: 0.06
+  - id: j10-damage
+    points: 0.01
+  - id: j10-count
+    points: 0.01
+  - id: j10-support
+    points: 0.02
+  - id: j10-pairs
+    points: 0.02
+  - id: j10-choice
+    points: 0.02
+  - id: j10-risks
+    points: 0.02
+  - id: j10-breaks
+    points: 0.02
+  - id: j10-receipts
+    points: 0.01
+  - id: j10-original
+    points: 0.01
+  - id: j10-current
+    points: 0.01
+  - id: j10-publications
+    points: 0.01
+  - id: j10-refunds
+    points: 0.01
+  - id: j10-gap
+    points: 0.03
+  - id: j10-histories
+    points: 0.03
+  - id: j10-credit
+    points: 0.03
+  - id: j10-postings
+    points: 0.06
+  - id: j10-closed
+    points: 0.03
+  - id: j10-prior_damage
+    points: 0.01
+  - id: j10-prior_count
+    points: 0.01
+  - id: j10-prior_support
+    points: 0.02
+  - id: j10-prior_pairs
+    points: 0.02
+  - id: j10-prior_choice
+    points: 0.02
+  - id: j10-prior_risks
+    points: 0.02
+  - id: j10-prior_breaks
+    points: 0.02
+  - id: j10-window_errors
+    points: 0.03
+  - id: t01-stmt
+    points: 0.06
+  - id: t01-except
+    points: 0.06
+  - id: t01-glintf
+    points: 0.06
+  - id: t01-payout
+    points: 0.06
+  - id: t01-carry
+    points: 0.06
+  - id: t01-damage
+    points: 0.01
+  - id: t01-count
+    points: 0.01
+  - id: t01-support
+    points: 0.02
+  - id: t01-pairs
+    points: 0.02
+  - id: t01-choice
+    points: 0.02
+  - id: t01-risks
+    points: 0.02
+  - id: t01-breaks
+    points: 0.02
+  - id: t01-receipts
+    points: 0.01
+  - id: t01-original
+    points: 0.01
+  - id: t01-current
+    points: 0.01
+  - id: t01-publications
+    points: 0.01
+  - id: t01-refunds
+    points: 0.01
+  - id: t01-gap
+    points: 0.03
+  - id: t01-histories
+    points: 0.03
+  - id: t01-credit
+    points: 0.03
+  - id: t01-postings
+    points: 0.06
+  - id: t01-closed
+    points: 0.03
+  - id: t01-prior_damage
+    points: 0.01
+  - id: t01-prior_count
+    points: 0.01
+  - id: t01-prior_support
+    points: 0.02
+  - id: t01-prior_pairs
+    points: 0.02
+  - id: t01-prior_choice
+    points: 0.02
+  - id: t01-prior_risks
+    points: 0.02
+  - id: t01-prior_breaks
+    points: 0.02
+  - id: t01-window_errors
+    points: 0.03
+  - id: t02-stmt
+    points: 0.06
+  - id: t02-except
+    points: 0.06
+  - id: t02-glintf
+    points: 0.06
+  - id: t02-payout
+    points: 0.06
+  - id: t02-carry
+    points: 0.06
+  - id: t02-damage
+    points: 0.01
+  - id: t02-count
+    points: 0.01
+  - id: t02-support
+    points: 0.02
+  - id: t02-pairs
+    points: 0.02
+  - id: t02-choice
+    points: 0.02
+  - id: t02-risks
+    points: 0.02
+  - id: t02-breaks
+    points: 0.02
+  - id: t02-receipts
+    points: 0.01
+  - id: t02-original
+    points: 0.01
+  - id: t02-current
+    points: 0.01
+  - id: t02-publications
+    points: 0.01
+  - id: t02-refunds
+    points: 0.01
+  - id: t02-gap
+    points: 0.03
+  - id: t02-histories
+    points: 0.03
+  - id: t02-credit
+    points: 0.03
+  - id: t02-postings
+    points: 0.06
+  - id: t02-closed
+    points: 0.03
+  - id: t02-prior_damage
+    points: 0.01
+  - id: t02-prior_count
+    points: 0.01
+  - id: t02-prior_support
+    points: 0.02
+  - id: t02-prior_pairs
+    points: 0.02
+  - id: t02-prior_choice
+    points: 0.02
+  - id: t02-prior_risks
+    points: 0.02
+  - id: t02-prior_breaks
+    points: 0.02
+  - id: t02-window_errors
+    points: 0.03
+  - id: t03-stmt
+    points: 0.06
+  - id: t03-except
+    points: 0.06
+  - id: t03-glintf
+    points: 0.06
+  - id: t03-payout
+    points: 0.06
+  - id: t03-carry
+    points: 0.06
+  - id: t03-damage
+    points: 0.01
+  - id: t03-count
+    points: 0.01
+  - id: t03-support
+    points: 0.02
+  - id: t03-pairs
+    points: 0.02
+  - id: t03-choice
+    points: 0.02
+  - id: t03-risks
+    points: 0.02
+  - id: t03-breaks
+    points: 0.02
+  - id: t03-receipts
+    points: 0.01
+  - id: t03-original
+    points: 0.01
+  - id: t03-current
+    points: 0.01
+  - id: t03-publications
+    points: 0.01
+  - id: t03-refunds
+    points: 0.01
+  - id: t03-gap
+    points: 0.03
+  - id: t03-histories
+    points: 0.03
+  - id: t03-credit
+    points: 0.03
+  - id: t03-postings
+    points: 0.06
+  - id: t03-closed
+    points: 0.03
+  - id: t03-prior_damage
+    points: 0.01
+  - id: t03-prior_count
+    points: 0.01
+  - id: t03-prior_support
+    points: 0.02
+  - id: t03-prior_pairs
+    points: 0.02
+  - id: t03-prior_choice
+    points: 0.02
+  - id: t03-prior_risks
+    points: 0.02
+  - id: t03-prior_breaks
+    points: 0.02
+  - id: t03-window_errors
+    points: 0.03
+  - id: t04-stmt
+    points: 0.06
+  - id: t04-except
+    points: 0.06
+  - id: t04-glintf
+    points: 0.06
+  - id: t04-payout
+    points: 0.06
+  - id: t04-carry
+    points: 0.06
+  - id: t04-damage
+    points: 0.01
+  - id: t04-count
+    points: 0.01
+  - id: t04-support
+    points: 0.02
+  - id: t04-pairs
+    points: 0.02
+  - id: t04-choice
+    points: 0.02
+  - id: t04-risks
+    points: 0.02
+  - id: t04-breaks
+    points: 0.02
+  - id: t04-receipts
+    points: 0.01
+  - id: t04-original
+    points: 0.01
+  - id: t04-current
+    points: 0.01
+  - id: t04-publications
+    points: 0.01
+  - id: t04-refunds
+    points: 0.01
+  - id: t04-gap
+    points: 0.03
+  - id: t04-histories
+    points: 0.03
+  - id: t04-credit
+    points: 0.03
+  - id: t04-postings
+    points: 0.06
+  - id: t04-closed
+    points: 0.03
+  - id: t04-prior_damage
+    points: 0.01
+  - id: t04-prior_count
+    points: 0.01
+  - id: t04-prior_support
+    points: 0.02
+  - id: t04-prior_pairs
+    points: 0.02
+  - id: t04-prior_choice
+    points: 0.02
+  - id: t04-prior_risks
+    points: 0.02
+  - id: t04-prior_breaks
+    points: 0.02
+  - id: t04-window_errors
+    points: 0.03
+  - id: s01-stmt
+    points: 0.18
+  - id: s01-except
+    points: 0.18
+  - id: s01-glintf
+    points: 0.18
+  - id: s01-payout
+    points: 0.18
+  - id: s01-carry
+    points: 0.18
+  - id: s01-damage
+    points: 0.02
+  - id: s01-count
+    points: 0.02
+  - id: s01-support
+    points: 0.04
+  - id: s01-pairs
+    points: 0.04
+  - id: s01-choice
+    points: 0.04
+  - id: s01-risks
+    points: 0.04
+  - id: s01-breaks
+    points: 0.04
+  - id: s01-receipts
+    points: 0.02
+  - id: s01-original
+    points: 0.02
+  - id: s01-current
+    points: 0.02
+  - id: s01-publications
+    points: 0.02
+  - id: s01-refunds
+    points: 0.02
+  - id: s01-gap
+    points: 0.08
+  - id: s01-histories
+    points: 0.15
+  - id: s01-credit
+    points: 0.08
+  - id: s01-postings
+    points: 0.15
+  - id: s01-closed
+    points: 0.06
+  - id: s01-prior_damage
+    points: 0.02
+  - id: s01-prior_count
+    points: 0.02
+  - id: s01-prior_support
+    points: 0.04
+  - id: s01-prior_pairs
+    points: 0.04
+  - id: s01-prior_choice
+    points: 0.04
+  - id: s01-prior_risks
+    points: 0.04
+  - id: s01-prior_breaks
+    points: 0.04
+  - id: s02-stmt
+    points: 0.18
+  - id: s02-except
+    points: 0.18
+  - id: s02-glintf
+    points: 0.18
+  - id: s02-payout
+    points: 0.18
+  - id: s02-carry
+    points: 0.18
+  - id: s02-damage
+    points: 0.02
+  - id: s02-count
+    points: 0.02
+  - id: s02-support
+    points: 0.04
+  - id: s02-pairs
+    points: 0.04
+  - id: s02-choice
+    points: 0.04
+  - id: s02-risks
+    points: 0.04
+  - id: s02-breaks
+    points: 0.04
+  - id: s02-receipts
+    points: 0.02
+  - id: s02-original
+    points: 0.02
+  - id: s02-current
+    points: 0.02
+  - id: s02-publications
+    points: 0.02
+  - id: s02-refunds
+    points: 0.02
+  - id: s02-gap
+    points: 0.08
+  - id: s02-histories
+    points: 0.15
+  - id: s02-credit
+    points: 0.08
+  - id: s02-postings
+    points: 0.15
+  - id: s02-closed
+    points: 0.06
+  - id: s02-prior_damage
+    points: 0.02
+  - id: s02-prior_count
+    points: 0.02
+  - id: s02-prior_support
+    points: 0.04
+  - id: s02-prior_pairs
+    points: 0.04
+  - id: s02-prior_choice
+    points: 0.04
+  - id: s02-prior_risks
+    points: 0.04
+  - id: s02-prior_breaks
+    points: 0.04
+  - id: s03-stmt
+    points: 0.18
+  - id: s03-except
+    points: 0.18
+  - id: s03-glintf
+    points: 0.18
+  - id: s03-payout
+    points: 0.18
+  - id: s03-carry
+    points: 0.18
+  - id: s03-damage
+    points: 0.02
+  - id: s03-count
+    points: 0.02
+  - id: s03-support
+    points: 0.04
+  - id: s03-pairs
+    points: 0.04
+  - id: s03-choice
+    points: 0.04
+  - id: s03-risks
+    points: 0.04
+  - id: s03-breaks
+    points: 0.04
+  - id: s03-receipts
+    points: 0.02
+  - id: s03-original
+    points: 0.02
+  - id: s03-current
+    points: 0.02
+  - id: s03-publications
+    points: 0.02
+  - id: s03-refunds
+    points: 0.02
+  - id: s03-gap
+    points: 0.08
+  - id: s03-histories
+    points: 0.15
+  - id: s03-credit
+    points: 0.08
+  - id: s03-postings
+    points: 0.15
+  - id: s03-closed
+    points: 0.06
+  - id: s03-prior_damage
+    points: 0.02
+  - id: s03-prior_count
+    points: 0.02
+  - id: s03-prior_support
+    points: 0.04
+  - id: s03-prior_pairs
+    points: 0.04
+  - id: s03-prior_choice
+    points: 0.04
+  - id: s03-prior_risks
+    points: 0.04
+  - id: s03-prior_breaks
+    points: 0.04
+  - id: s04-stmt
+    points: 0.18
+  - id: s04-except
+    points: 0.18
+  - id: s04-glintf
+    points: 0.18
+  - id: s04-payout
+    points: 0.18
+  - id: s04-carry
+    points: 0.18
+  - id: s04-damage
+    points: 0.02
+  - id: s04-count
+    points: 0.02
+  - id: s04-support
+    points: 0.04
+  - id: s04-pairs
+    points: 0.04
+  - id: s04-choice
+    points: 0.04
+  - id: s04-risks
+    points: 0.04
+  - id: s04-breaks
+    points: 0.04
+  - id: s04-receipts
+    points: 0.02
+  - id: s04-original
+    points: 0.02
+  - id: s04-current
+    points: 0.02
+  - id: s04-publications
+    points: 0.02
+  - id: s04-refunds
+    points: 0.02
+  - id: s04-gap
+    points: 0.08
+  - id: s04-histories
+    points: 0.15
+  - id: s04-credit
+    points: 0.08
+  - id: s04-postings
+    points: 0.15
+  - id: s04-closed
+    points: 0.06
+  - id: s04-prior_damage
+    points: 0.02
+  - id: s04-prior_count
+    points: 0.02
+  - id: s04-prior_support
+    points: 0.04
+  - id: s04-prior_pairs
+    points: 0.04
+  - id: s04-prior_choice
+    points: 0.04
+  - id: s04-prior_risks
+    points: 0.04
+  - id: s04-prior_breaks
+    points: 0.04
+  - id: s05-stmt
+    points: 0.18
+  - id: s05-except
+    points: 0.18
+  - id: s05-glintf
+    points: 0.18
+  - id: s05-payout
+    points: 0.18
+  - id: s05-carry
+    points: 0.18
+  - id: s05-damage
+    points: 0.02
+  - id: s05-count
+    points: 0.02
+  - id: s05-support
+    points: 0.04
+  - id: s05-pairs
+    points: 0.04
+  - id: s05-choice
+    points: 0.04
+  - id: s05-risks
+    points: 0.04
+  - id: s05-breaks
+    points: 0.04
+  - id: s05-receipts
+    points: 0.02
+  - id: s05-original
+    points: 0.02
+  - id: s05-current
+    points: 0.02
+  - id: s05-publications
+    points: 0.02
+  - id: s05-refunds
+    points: 0.02
+  - id: s05-gap
+    points: 0.08
+  - id: s05-histories
+    points: 0.15
+  - id: s05-credit
+    points: 0.08
+  - id: s05-postings
+    points: 0.15
+  - id: s05-closed
+    points: 0.06
+  - id: s05-prior_damage
+    points: 0.02
+  - id: s05-prior_count
+    points: 0.02
+  - id: s05-prior_support
+    points: 0.04
+  - id: s05-prior_pairs
+    points: 0.04
+  - id: s05-prior_choice
+    points: 0.04
+  - id: s05-prior_risks
+    points: 0.04
+  - id: s05-prior_breaks
+    points: 0.04
+  - id: s06-stmt
+    points: 0.18
+  - id: s06-except
+    points: 0.18
+  - id: s06-glintf
+    points: 0.18
+  - id: s06-payout
+    points: 0.18
+  - id: s06-carry
+    points: 0.18
+  - id: s06-damage
+    points: 0.02
+  - id: s06-count
+    points: 0.02
+  - id: s06-support
+    points: 0.04
+  - id: s06-pairs
+    points: 0.04
+  - id: s06-choice
+    points: 0.04
+  - id: s06-risks
+    points: 0.04
+  - id: s06-breaks
+    points: 0.04
+  - id: s06-receipts
+    points: 0.02
+  - id: s06-original
+    points: 0.02
+  - id: s06-current
+    points: 0.02
+  - id: s06-publications
+    points: 0.02
+  - id: s06-refunds
+    points: 0.02
+  - id: s06-gap
+    points: 0.08
+  - id: s06-histories
+    points: 0.15
+  - id: s06-credit
+    points: 0.08
+  - id: s06-postings
+    points: 0.15
+  - id: s06-closed
+    points: 0.06
+  - id: s06-prior_damage
+    points: 0.02
+  - id: s06-prior_count
+    points: 0.02
+  - id: s06-prior_support
+    points: 0.04
+  - id: s06-prior_pairs
+    points: 0.04
+  - id: s06-prior_choice
+    points: 0.04
+  - id: s06-prior_risks
+    points: 0.04
+  - id: s06-prior_breaks
+    points: 0.04
+  - id: s07-stmt
+    points: 0.18
+  - id: s07-except
+    points: 0.18
+  - id: s07-glintf
+    points: 0.18
+  - id: s07-payout
+    points: 0.18
+  - id: s07-carry
+    points: 0.18
+  - id: s07-damage
+    points: 0.02
+  - id: s07-count
+    points: 0.02
+  - id: s07-support
+    points: 0.04
+  - id: s07-pairs
+    points: 0.04
+  - id: s07-choice
+    points: 0.04
+  - id: s07-risks
+    points: 0.04
+  - id: s07-breaks
+    points: 0.04
+  - id: s07-receipts
+    points: 0.02
+  - id: s07-original
+    points: 0.02
+  - id: s07-current
+    points: 0.02
+  - id: s07-publications
+    points: 0.02
+  - id: s07-refunds
+    points: 0.02
+  - id: s07-gap
+    points: 0.08
+  - id: s07-histories
+    points: 0.15
+  - id: s07-credit
+    points: 0.08
+  - id: s07-postings
+    points: 0.15
+  - id: s07-closed
+    points: 0.06
+  - id: s07-prior_damage
+    points: 0.02
+  - id: s07-prior_count
+    points: 0.02
+  - id: s07-prior_support
+    points: 0.04
+  - id: s07-prior_pairs
+    points: 0.04
+  - id: s07-prior_choice
+    points: 0.04
+  - id: s07-prior_risks
+    points: 0.04
+  - id: s07-prior_breaks
+    points: 0.04
+  - id: s08-stmt
+    points: 0.18
+  - id: s08-except
+    points: 0.18
+  - id: s08-glintf
+    points: 0.18
+  - id: s08-payout
+    points: 0.18
+  - id: s08-carry
+    points: 0.18
+  - id: s08-damage
+    points: 0.02
+  - id: s08-count
+    points: 0.02
+  - id: s08-support
+    points: 0.04
+  - id: s08-pairs
+    points: 0.04
+  - id: s08-choice
+    points: 0.04
+  - id: s08-risks
+    points: 0.04
+  - id: s08-breaks
+    points: 0.04
+  - id: s08-receipts
+    points: 0.02
+  - id: s08-original
+    points: 0.02
+  - id: s08-current
+    points: 0.02
+  - id: s08-publications
+    points: 0.02
+  - id: s08-refunds
+    points: 0.02
+  - id: s08-gap
+    points: 0.08
+  - id: s08-histories
+    points: 0.15
+  - id: s08-credit
+    points: 0.08
+  - id: s08-postings
+    points: 0.15
+  - id: s08-closed
+    points: 0.06
+  - id: s08-prior_damage
+    points: 0.02
+  - id: s08-prior_count
+    points: 0.02
+  - id: s08-prior_support
+    points: 0.04
+  - id: s08-prior_pairs
+    points: 0.04
+  - id: s08-prior_choice
+    points: 0.04
+  - id: s08-prior_risks
+    points: 0.04
+  - id: s08-prior_breaks
+    points: 0.04
+  - id: s09-stmt
+    points: 0.18
+  - id: s09-except
+    points: 0.18
+  - id: s09-glintf
+    points: 0.18
+  - id: s09-payout
+    points: 0.18
+  - id: s09-carry
+    points: 0.18
+  - id: s09-damage
+    points: 0.02
+  - id: s09-count
+    points: 0.02
+  - id: s09-support
+    points: 0.04
+  - id: s09-pairs
+    points: 0.04
+  - id: s09-choice
+    points: 0.04
+  - id: s09-risks
+    points: 0.04
+  - id: s09-breaks
+    points: 0.04
+  - id: s09-receipts
+    points: 0.02
+  - id: s09-original
+    points: 0.02
+  - id: s09-current
+    points: 0.02
+  - id: s09-publications
+    points: 0.02
+  - id: s09-refunds
+    points: 0.02
+  - id: s09-gap
+    points: 0.08
+  - id: s09-histories
+    points: 0.15
+  - id: s09-credit
+    points: 0.08
+  - id: s09-postings
+    points: 0.15
+  - id: s09-closed
+    points: 0.06
+  - id: s09-prior_damage
+    points: 0.02
+  - id: s09-prior_count
+    points: 0.02
+  - id: s09-prior_support
+    points: 0.04
+  - id: s09-prior_pairs
+    points: 0.04
+  - id: s09-prior_choice
+    points: 0.04
+  - id: s09-prior_risks
+    points: 0.04
+  - id: s09-prior_breaks
+    points: 0.04
+  - id: s10-stmt
+    points: 0.18
+  - id: s10-except
+    points: 0.18
+  - id: s10-glintf
+    points: 0.18
+  - id: s10-payout
+    points: 0.18
+  - id: s10-carry
+    points: 0.18
+  - id: s10-damage
+    points: 0.02
+  - id: s10-count
+    points: 0.02
+  - id: s10-support
+    points: 0.04
+  - id: s10-pairs
+    points: 0.04
+  - id: s10-choice
+    points: 0.04
+  - id: s10-risks
+    points: 0.04
+  - id: s10-breaks
+    points: 0.04
+  - id: s10-receipts
+    points: 0.02
+  - id: s10-original
+    points: 0.02
+  - id: s10-current
+    points: 0.02
+  - id: s10-publications
+    points: 0.02
+  - id: s10-refunds
+    points: 0.02
+  - id: s10-gap
+    points: 0.08
+  - id: s10-histories
+    points: 0.15
+  - id: s10-credit
+    points: 0.08
+  - id: s10-postings
+    points: 0.15
+  - id: s10-closed
+    points: 0.06
+  - id: s10-prior_damage
+    points: 0.02
+  - id: s10-prior_count
+    points: 0.02
+  - id: s10-prior_support
+    points: 0.04
+  - id: s10-prior_pairs
+    points: 0.04
+  - id: s10-prior_choice
+    points: 0.04
+  - id: s10-prior_risks
+    points: 0.04
+  - id: s10-prior_breaks
+    points: 0.04
+  - id: s11-stmt
+    points: 0.18
+  - id: s11-except
+    points: 0.18
+  - id: s11-glintf
+    points: 0.18
+  - id: s11-payout
+    points: 0.18
+  - id: s11-carry
+    points: 0.18
+  - id: s11-damage
+    points: 0.02
+  - id: s11-count
+    points: 0.02
+  - id: s11-support
+    points: 0.04
+  - id: s11-pairs
+    points: 0.04
+  - id: s11-choice
+    points: 0.04
+  - id: s11-risks
+    points: 0.04
+  - id: s11-breaks
+    points: 0.04
+  - id: s11-receipts
+    points: 0.02
+  - id: s11-original
+    points: 0.02
+  - id: s11-current
+    points: 0.02
+  - id: s11-publications
+    points: 0.02
+  - id: s11-refunds
+    points: 0.02
+  - id: s11-gap
+    points: 0.08
+  - id: s11-histories
+    points: 0.15
+  - id: s11-credit
+    points: 0.08
+  - id: s11-postings
+    points: 0.15
+  - id: s11-closed
+    points: 0.06
+  - id: s11-prior_damage
+    points: 0.02
+  - id: s11-prior_count
+    points: 0.02
+  - id: s11-prior_support
+    points: 0.04
+  - id: s11-prior_pairs
+    points: 0.04
+  - id: s11-prior_choice
+    points: 0.04
+  - id: s11-prior_risks
+    points: 0.04
+  - id: s11-prior_breaks
+    points: 0.04
+  - id: s12-stmt
+    points: 0.18
+  - id: s12-except
+    points: 0.18
+  - id: s12-glintf
+    points: 0.18
+  - id: s12-payout
+    points: 0.18
+  - id: s12-carry
+    points: 0.18
+  - id: s12-damage
+    points: 0.02
+  - id: s12-count
+    points: 0.02
+  - id: s12-support
+    points: 0.04
+  - id: s12-pairs
+    points: 0.04
+  - id: s12-choice
+    points: 0.04
+  - id: s12-risks
+    points: 0.04
+  - id: s12-breaks
+    points: 0.04
+  - id: s12-receipts
+    points: 0.02
+  - id: s12-original
+    points: 0.02
+  - id: s12-current
+    points: 0.02
+  - id: s12-publications
+    points: 0.02
+  - id: s12-refunds
+    points: 0.02
+  - id: s12-gap
+    points: 0.08
+  - id: s12-histories
+    points: 0.15
+  - id: s12-credit
+    points: 0.08
+  - id: s12-postings
+    points: 0.15
+  - id: s12-closed
+    points: 0.06
+  - id: s12-prior_damage
+    points: 0.02
+  - id: s12-prior_count
+    points: 0.02
+  - id: s12-prior_support
+    points: 0.04
+  - id: s12-prior_pairs
+    points: 0.04
+  - id: s12-prior_choice
+    points: 0.04
+  - id: s12-prior_risks
+    points: 0.04
+  - id: s12-prior_breaks
+    points: 0.04
+  - id: s13-stmt
+    points: 0.18
+  - id: s13-except
+    points: 0.18
+  - id: s13-glintf
+    points: 0.18
+  - id: s13-payout
+    points: 0.18
+  - id: s13-carry
+    points: 0.18
+  - id: s13-damage
+    points: 0.02
+  - id: s13-count
+    points: 0.02
+  - id: s13-support
+    points: 0.04
+  - id: s13-pairs
+    points: 0.04
+  - id: s13-choice
+    points: 0.04
+  - id: s13-risks
+    points: 0.04
+  - id: s13-breaks
+    points: 0.04
+  - id: s13-receipts
+    points: 0.02
+  - id: s13-original
+    points: 0.02
+  - id: s13-current
+    points: 0.02
+  - id: s13-publications
+    points: 0.02
+  - id: s13-refunds
+    points: 0.02
+  - id: s13-gap
+    points: 0.08
+  - id: s13-histories
+    points: 0.12
+  - id: s13-credit
+    points: 0.08
+  - id: s13-postings
+    points: 0.15
+  - id: s13-closed
+    points: 0.06
+  - id: s13-returns
+    points: 0.03
+  - id: s13-prior_damage
+    points: 0.02
+  - id: s13-prior_count
+    points: 0.02
+  - id: s13-prior_support
+    points: 0.04
+  - id: s13-prior_pairs
+    points: 0.04
+  - id: s13-prior_choice
+    points: 0.04
+  - id: s13-prior_risks
+    points: 0.04
+  - id: s13-prior_breaks
+    points: 0.04
+  - id: r01-stmt
+    points: 0.3
+  - id: r01-except
+    points: 0.3
+  - id: r01-glintf
+    points: 0.3
+  - id: r01-payout
+    points: 0.3
+  - id: r01-carry
+    points: 0.3
+  - id: r01-damage
+    points: 0.03
+  - id: r01-count
+    points: 0.03
+  - id: r01-support
+    points: 0.06
+  - id: r01-pairs
+    points: 0.06
+  - id: r01-choice
+    points: 0.06
+  - id: r01-risks
+    points: 0.06
+  - id: r01-breaks
+    points: 0.06
+  - id: r01-receipts
+    points: 0.02
+  - id: r01-original
+    points: 0.02
+  - id: r01-current
+    points: 0.02
+  - id: r01-publications
+    points: 0.02
+  - id: r01-refunds
+    points: 0.02
+  - id: r01-gap
+    points: 0.08
+  - id: r01-histories
+    points: 0.2
+  - id: r01-credit
+    points: 0.09
+  - id: r01-postings
+    points: 0.18
+  - id: r01-closed
+    points: 0.08
+  - id: r01-returns
+    points: 0.75
+  - id: r01-prior_damage
+    points: 0.03
+  - id: r01-prior_count
+    points: 0.03
+  - id: r01-prior_support
+    points: 0.06
+  - id: r01-prior_pairs
+    points: 0.06
+  - id: r01-prior_choice
+    points: 0.06
+  - id: r01-prior_risks
+    points: 0.06
+  - id: r01-prior_breaks
+    points: 0.06
+  - id: r02-stmt
+    points: 0.3
+  - id: r02-except
+    points: 0.3
+  - id: r02-glintf
+    points: 0.3
+  - id: r02-payout
+    points: 0.3
+  - id: r02-carry
+    points: 0.3
+  - id: r02-damage
+    points: 0.03
+  - id: r02-count
+    points: 0.03
+  - id: r02-support
+    points: 0.06
+  - id: r02-pairs
+    points: 0.06
+  - id: r02-choice
+    points: 0.06
+  - id: r02-risks
+    points: 0.06
+  - id: r02-breaks
+    points: 0.06
+  - id: r02-receipts
+    points: 0.02
+  - id: r02-original
+    points: 0.02
+  - id: r02-current
+    points: 0.02
+  - id: r02-publications
+    points: 0.02
+  - id: r02-refunds
+    points: 0.02
+  - id: r02-gap
+    points: 0.08
+  - id: r02-histories
+    points: 0.2
+  - id: r02-credit
+    points: 0.09
+  - id: r02-postings
+    points: 0.18
+  - id: r02-closed
+    points: 0.08
+  - id: r02-returns
+    points: 0.75
+  - id: r02-prior_damage
+    points: 0.03
+  - id: r02-prior_count
+    points: 0.03
+  - id: r02-prior_support
+    points: 0.06
+  - id: r02-prior_pairs
+    points: 0.06
+  - id: r02-prior_choice
+    points: 0.06
+  - id: r02-prior_risks
+    points: 0.06
+  - id: r02-prior_breaks
+    points: 0.06
+  - id: r03-stmt
+    points: 0.3
+  - id: r03-except
+    points: 0.3
+  - id: r03-glintf
+    points: 0.3
+  - id: r03-payout
+    points: 0.3
+  - id: r03-carry
+    points: 0.3
+  - id: r03-damage
+    points: 0.03
+  - id: r03-count
+    points: 0.03
+  - id: r03-support
+    points: 0.06
+  - id: r03-pairs
+    points: 0.06
+  - id: r03-choice
+    points: 0.06
+  - id: r03-risks
+    points: 0.06
+  - id: r03-breaks
+    points: 0.06
+  - id: r03-receipts
+    points: 0.02
+  - id: r03-original
+    points: 0.02
+  - id: r03-current
+    points: 0.02
+  - id: r03-publications
+    points: 0.02
+  - id: r03-refunds
+    points: 0.02
+  - id: r03-gap
+    points: 0.08
+  - id: r03-histories
+    points: 0.2
+  - id: r03-credit
+    points: 0.09
+  - id: r03-postings
+    points: 0.18
+  - id: r03-closed
+    points: 0.08
+  - id: r03-returns
+    points: 0.75
+  - id: r03-prior_damage
+    points: 0.03
+  - id: r03-prior_count
+    points: 0.03
+  - id: r03-prior_support
+    points: 0.06
+  - id: r03-prior_pairs
+    points: 0.06
+  - id: r03-prior_choice
+    points: 0.06
+  - id: r03-prior_risks
+    points: 0.06
+  - id: r03-prior_breaks
+    points: 0.06
+  - id: r04-stmt
+    points: 0.3
+  - id: r04-except
+    points: 0.3
+  - id: r04-glintf
+    points: 0.3
+  - id: r04-payout
+    points: 0.3
+  - id: r04-carry
+    points: 0.3
+  - id: r04-damage
+    points: 0.03
+  - id: r04-count
+    points: 0.03
+  - id: r04-support
+    points: 0.06
+  - id: r04-pairs
+    points: 0.06
+  - id: r04-choice
+    points: 0.06
+  - id: r04-risks
+    points: 0.06
+  - id: r04-breaks
+    points: 0.06
+  - id: r04-receipts
+    points: 0.02
+  - id: r04-original
+    points: 0.02
+  - id: r04-current
+    points: 0.02
+  - id: r04-publications
+    points: 0.02
+  - id: r04-refunds
+    points: 0.02
+  - id: r04-gap
+    points: 0.08
+  - id: r04-histories
+    points: 0.2
+  - id: r04-credit
+    points: 0.09
+  - id: r04-postings
+    points: 0.18
+  - id: r04-closed
+    points: 0.08
+  - id: r04-returns
+    points: 0.75
+  - id: r04-prior_damage
+    points: 0.03
+  - id: r04-prior_count
+    points: 0.03
+  - id: r04-prior_support
+    points: 0.06
+  - id: r04-prior_pairs
+    points: 0.06
+  - id: r04-prior_choice
+    points: 0.06
+  - id: r04-prior_risks
+    points: 0.06
+  - id: r04-prior_breaks
+    points: 0.06
+  - id: r05-stmt
+    points: 0.3
+  - id: r05-except
+    points: 0.3
+  - id: r05-glintf
+    points: 0.3
+  - id: r05-payout
+    points: 0.3
+  - id: r05-carry
+    points: 0.3
+  - id: r05-damage
+    points: 0.03
+  - id: r05-count
+    points: 0.03
+  - id: r05-support
+    points: 0.06
+  - id: r05-pairs
+    points: 0.06
+  - id: r05-choice
+    points: 0.06
+  - id: r05-risks
+    points: 0.06
+  - id: r05-breaks
+    points: 0.06
+  - id: r05-receipts
+    points: 0.02
+  - id: r05-original
+    points: 0.02
+  - id: r05-current
+    points: 0.02
+  - id: r05-publications
+    points: 0.02
+  - id: r05-refunds
+    points: 0.02
+  - id: r05-gap
+    points: 0.08
+  - id: r05-histories
+    points: 0.2
+  - id: r05-credit
+    points: 0.09
+  - id: r05-postings
+    points: 0.18
+  - id: r05-closed
+    points: 0.08
+  - id: r05-returns
+    points: 0.75
+  - id: r05-prior_damage
+    points: 0.03
+  - id: r05-prior_count
+    points: 0.03
+  - id: r05-prior_support
+    points: 0.06
+  - id: r05-prior_pairs
+    points: 0.06
+  - id: r05-prior_choice
+    points: 0.06
+  - id: r05-prior_risks
+    points: 0.06
+  - id: r05-prior_breaks
+    points: 0.06
+  - id: r06-stmt
+    points: 0.3
+  - id: r06-except
+    points: 0.3
+  - id: r06-glintf
+    points: 0.3
+  - id: r06-payout
+    points: 0.3
+  - id: r06-carry
+    points: 0.3
+  - id: r06-damage
+    points: 0.03
+  - id: r06-count
+    points: 0.03
+  - id: r06-support
+    points: 0.06
+  - id: r06-pairs
+    points: 0.06
+  - id: r06-choice
+    points: 0.06
+  - id: r06-risks
+    points: 0.06
+  - id: r06-breaks
+    points: 0.06
+  - id: r06-receipts
+    points: 0.02
+  - id: r06-original
+    points: 0.02
+  - id: r06-current
+    points: 0.02
+  - id: r06-publications
+    points: 0.02
+  - id: r06-refunds
+    points: 0.02
+  - id: r06-gap
+    points: 0.08
+  - id: r06-histories
+    points: 0.2
+  - id: r06-credit
+    points: 0.09
+  - id: r06-postings
+    points: 0.18
+  - id: r06-closed
+    points: 0.08
+  - id: r06-returns
+    points: 0.75
+  - id: r06-prior_damage
+    points: 0.03
+  - id: r06-prior_count
+    points: 0.03
+  - id: r06-prior_support
+    points: 0.06
+  - id: r06-prior_pairs
+    points: 0.06
+  - id: r06-prior_choice
+    points: 0.06
+  - id: r06-prior_risks
+    points: 0.06
+  - id: r06-prior_breaks
+    points: 0.06
+  - id: r07-stmt
+    points: 0.3
+  - id: r07-except
+    points: 0.3
+  - id: r07-glintf
+    points: 0.3
+  - id: r07-payout
+    points: 0.3
+  - id: r07-carry
+    points: 0.3
+  - id: r07-damage
+    points: 0.03
+  - id: r07-count
+    points: 0.03
+  - id: r07-support
+    points: 0.06
+  - id: r07-pairs
+    points: 0.06
+  - id: r07-choice
+    points: 0.06
+  - id: r07-risks
+    points: 0.06
+  - id: r07-breaks
+    points: 0.06
+  - id: r07-receipts
+    points: 0.02
+  - id: r07-original
+    points: 0.02
+  - id: r07-current
+    points: 0.02
+  - id: r07-publications
+    points: 0.02
+  - id: r07-refunds
+    points: 0.02
+  - id: r07-gap
+    points: 0.08
+  - id: r07-histories
+    points: 0.2
+  - id: r07-credit
+    points: 0.09
+  - id: r07-postings
+    points: 0.18
+  - id: r07-closed
+    points: 0.08
+  - id: r07-returns
+    points: 0.75
+  - id: r07-prior_damage
+    points: 0.03
+  - id: r07-prior_count
+    points: 0.03
+  - id: r07-prior_support
+    points: 0.06
+  - id: r07-prior_pairs
+    points: 0.06
+  - id: r07-prior_choice
+    points: 0.06
+  - id: r07-prior_risks
+    points: 0.06
+  - id: r07-prior_breaks
+    points: 0.06
+  - id: r08-stmt
+    points: 0.3
+  - id: r08-except
+    points: 0.3
+  - id: r08-glintf
+    points: 0.3
+  - id: r08-payout
+    points: 0.3
+  - id: r08-carry
+    points: 0.3
+  - id: r08-damage
+    points: 0.03
+  - id: r08-count
+    points: 0.03
+  - id: r08-support
+    points: 0.06
+  - id: r08-pairs
+    points: 0.06
+  - id: r08-choice
+    points: 0.06
+  - id: r08-risks
+    points: 0.06
+  - id: r08-breaks
+    points: 0.06
+  - id: r08-receipts
+    points: 0.02
+  - id: r08-original
+    points: 0.02
+  - id: r08-current
+    points: 0.02
+  - id: r08-publications
+    points: 0.02
+  - id: r08-refunds
+    points: 0.02
+  - id: r08-gap
+    points: 0.08
+  - id: r08-histories
+    points: 0.2
+  - id: r08-credit
+    points: 0.09
+  - id: r08-postings
+    points: 0.18
+  - id: r08-closed
+    points: 0.08
+  - id: r08-returns
+    points: 0.75
+  - id: r08-prior_damage
+    points: 0.03
+  - id: r08-prior_count
+    points: 0.03
+  - id: r08-prior_support
+    points: 0.06
+  - id: r08-prior_pairs
+    points: 0.06
+  - id: r08-prior_choice
+    points: 0.06
+  - id: r08-prior_risks
+    points: 0.06
+  - id: r08-prior_breaks
+    points: 0.06
+  - id: r09-stmt
+    points: 0.3
+  - id: r09-except
+    points: 0.3
+  - id: r09-glintf
+    points: 0.3
+  - id: r09-payout
+    points: 0.3
+  - id: r09-carry
+    points: 0.3
+  - id: r09-damage
+    points: 0.03
+  - id: r09-count
+    points: 0.03
+  - id: r09-support
+    points: 0.06
+  - id: r09-pairs
+    points: 0.06
+  - id: r09-choice
+    points: 0.06
+  - id: r09-risks
+    points: 0.06
+  - id: r09-breaks
+    points: 0.06
+  - id: r09-receipts
+    points: 0.02
+  - id: r09-original
+    points: 0.02
+  - id: r09-current
+    points: 0.02
+  - id: r09-publications
+    points: 0.02
+  - id: r09-refunds
+    points: 0.02
+  - id: r09-gap
+    points: 0.08
+  - id: r09-histories
+    points: 0.2
+  - id: r09-credit
+    points: 0.09
+  - id: r09-postings
+    points: 0.18
+  - id: r09-closed
+    points: 0.08
+  - id: r09-returns
+    points: 0.75
+  - id: r09-prior_damage
+    points: 0.03
+  - id: r09-prior_count
+    points: 0.03
+  - id: r09-prior_support
+    points: 0.06
+  - id: r09-prior_pairs
+    points: 0.06
+  - id: r09-prior_choice
+    points: 0.06
+  - id: r09-prior_risks
+    points: 0.06
+  - id: r09-prior_breaks
+    points: 0.06
+  - id: r10-stmt
+    points: 0.3
+  - id: r10-except
+    points: 0.3
+  - id: r10-glintf
+    points: 0.3
+  - id: r10-payout
+    points: 0.3
+  - id: r10-carry
+    points: 0.3
+  - id: r10-damage
+    points: 0.03
+  - id: r10-count
+    points: 0.03
+  - id: r10-support
+    points: 0.06
+  - id: r10-pairs
+    points: 0.06
+  - id: r10-choice
+    points: 0.06
+  - id: r10-risks
+    points: 0.06
+  - id: r10-breaks
+    points: 0.06
+  - id: r10-receipts
+    points: 0.02
+  - id: r10-original
+    points: 0.02
+  - id: r10-current
+    points: 0.02
+  - id: r10-publications
+    points: 0.02
+  - id: r10-refunds
+    points: 0.02
+  - id: r10-gap
+    points: 0.08
+  - id: r10-histories
+    points: 0.2
+  - id: r10-credit
+    points: 0.09
+  - id: r10-postings
+    points: 0.18
+  - id: r10-closed
+    points: 0.08
+  - id: r10-returns
+    points: 0.75
+  - id: r10-prior_damage
+    points: 0.03
+  - id: r10-prior_count
+    points: 0.03
+  - id: r10-prior_support
+    points: 0.06
+  - id: r10-prior_pairs
+    points: 0.06
+  - id: r10-prior_choice
+    points: 0.06
+  - id: r10-prior_risks
+    points: 0.06
+  - id: r10-prior_breaks
+    points: 0.06
+  - id: r21-stmt
+    points: 0.3
+  - id: r21-except
+    points: 0.3
+  - id: r21-glintf
+    points: 0.3
+  - id: r21-payout
+    points: 0.3
+  - id: r21-carry
+    points: 0.3
+  - id: r21-damage
+    points: 0.03
+  - id: r21-count
+    points: 0.03
+  - id: r21-support
+    points: 0.06
+  - id: r21-pairs
+    points: 0.06
+  - id: r21-choice
+    points: 0.06
+  - id: r21-risks
+    points: 0.06
+  - id: r21-breaks
+    points: 0.06
+  - id: r21-receipts
+    points: 0.02
+  - id: r21-original
+    points: 0.02
+  - id: r21-current
+    points: 0.02
+  - id: r21-publications
+    points: 0.02
+  - id: r21-refunds
+    points: 0.02
+  - id: r21-gap
+    points: 0.08
+  - id: r21-histories
+    points: 0.3
+  - id: r21-credit
+    points: 0.09
+  - id: r21-postings
+    points: 0.18
+  - id: r21-closed
+    points: 0.08
+  - id: r21-returns
+    points: 0.95
+  - id: r21-prior_damage
+    points: 0.03
+  - id: r21-prior_count
+    points: 0.03
+  - id: r21-prior_support
+    points: 0.06
+  - id: r21-prior_pairs
+    points: 0.06
+  - id: r21-prior_choice
+    points: 0.06
+  - id: r21-prior_risks
+    points: 0.06
+  - id: r21-prior_breaks
+    points: 0.06
+  - id: r22-stmt
+    points: 0.3
+  - id: r22-except
+    points: 0.3
+  - id: r22-glintf
+    points: 0.3
+  - id: r22-payout
+    points: 0.3
+  - id: r22-carry
+    points: 0.3
+  - id: r22-damage
+    points: 0.03
+  - id: r22-count
+    points: 0.03
+  - id: r22-support
+    points: 0.06
+  - id: r22-pairs
+    points: 0.06
+  - id: r22-choice
+    points: 0.06
+  - id: r22-risks
+    points: 0.06
+  - id: r22-breaks
+    points: 0.06
+  - id: r22-receipts
+    points: 0.02
+  - id: r22-original
+    points: 0.02
+  - id: r22-current
+    points: 0.02
+  - id: r22-publications
+    points: 0.02
+  - id: r22-refunds
+    points: 0.02
+  - id: r22-gap
+    points: 0.08
+  - id: r22-histories
+    points: 0.3
+  - id: r22-credit
+    points: 0.09
+  - id: r22-postings
+    points: 0.18
+  - id: r22-closed
+    points: 0.08
+  - id: r22-returns
+    points: 0.95
+  - id: r22-prior_damage
+    points: 0.03
+  - id: r22-prior_count
+    points: 0.03
+  - id: r22-prior_support
+    points: 0.06
+  - id: r22-prior_pairs
+    points: 0.06
+  - id: r22-prior_choice
+    points: 0.06
+  - id: r22-prior_risks
+    points: 0.06
+  - id: r22-prior_breaks
+    points: 0.06
+  - id: r23-stmt
+    points: 0.3
+  - id: r23-except
+    points: 0.3
+  - id: r23-glintf
+    points: 0.3
+  - id: r23-payout
+    points: 0.3
+  - id: r23-carry
+    points: 0.3
+  - id: r23-damage
+    points: 0.03
+  - id: r23-count
+    points: 0.03
+  - id: r23-support
+    points: 0.06
+  - id: r23-pairs
+    points: 0.06
+  - id: r23-choice
+    points: 0.06
+  - id: r23-risks
+    points: 0.06
+  - id: r23-breaks
+    points: 0.06
+  - id: r23-receipts
+    points: 0.02
+  - id: r23-original
+    points: 0.02
+  - id: r23-current
+    points: 0.02
+  - id: r23-publications
+    points: 0.02
+  - id: r23-refunds
+    points: 0.02
+  - id: r23-gap
+    points: 0.08
+  - id: r23-histories
+    points: 0.3
+  - id: r23-credit
+    points: 0.09
+  - id: r23-postings
+    points: 0.18
+  - id: r23-closed
+    points: 0.08
+  - id: r23-returns
+    points: 0.95
+  - id: r23-prior_damage
+    points: 0.03
+  - id: r23-prior_count
+    points: 0.03
+  - id: r23-prior_support
+    points: 0.06
+  - id: r23-prior_pairs
+    points: 0.06
+  - id: r23-prior_choice
+    points: 0.06
+  - id: r23-prior_risks
+    points: 0.06
+  - id: r23-prior_breaks
+    points: 0.06

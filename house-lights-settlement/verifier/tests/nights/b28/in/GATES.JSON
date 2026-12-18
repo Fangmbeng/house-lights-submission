@@ -1,0 +1,1 @@
+{"batches":[{"key":"OPEN","base":0,"edits":[["PRESS1920","ENTRY","CAST",0,1440,1],["PRESS1920","ENTRY","VIP",0,1440,1],["PRESS1920","CAST","GATE",0,1440,1],["PRESS1920","VIP","GATE",0,1440,1]],"scans":[["PRESS1920",1160,"V0101",3800]]},{"key":"VOID","base":1,"scans":[],"edits":[["PRESS1920","VIP","GATE",0,1440,0]]}]}

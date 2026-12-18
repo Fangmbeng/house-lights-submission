@@ -1,0 +1,1 @@
+{"bank":24000,"closes":[{"late":[]},{"late":[]},{"late":[]}],"receipts":[[["LOST"],10000],[["LOST","SECOND"],22000],[["SECOND","PAYEE"],24000]],"references":{"LOST":[0,"?????????"],"PAYEE":[2,"?????????"],"SECOND":[1,"?????????"]},"returns":{"LOST":[0]}}

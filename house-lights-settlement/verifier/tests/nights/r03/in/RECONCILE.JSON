@@ -1,0 +1,1 @@
+{"bank":42000,"closes":[{"late":[]},{"late":[]},{"late":[]}],"receipts":[[["ZPAY"],10000],[["ZPAY","MID"],22000],[["MID","APAY"],34000],[["APAY","WEIR"],54000]],"references":{"APAY":[2,"?????????"],"MID":[1,"?????????"],"WEIR":[3,"997543230"],"ZPAY":[0,"?????????"]},"returns":{"APAY":[0],"MID":[0],"ZPAY":[0]}}

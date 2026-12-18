@@ -1,0 +1,5 @@
+# Keep the exact bytes of fixed-width inputs, expected reports and run records on every platform.
+* -text
+*.gz binary
+*.DAT binary
+*.ACH binary

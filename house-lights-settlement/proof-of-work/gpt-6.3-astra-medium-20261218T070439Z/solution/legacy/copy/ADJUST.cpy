@@ -1,0 +1,97 @@
+       2110-READ-ADJUSTMENT.
+           READ ADJ-WORK-FILE
+               AT END SET END-OF-ADJUSTMENTS TO TRUE
+           END-READ.
+
+       2120-UNMATCHED.
+           MOVE 'W17' TO WS-EXC-CODE.
+           MOVE 'REVISION - NO VALID TICKET' TO WS-EXC-TEXT.
+           PERFORM 2240-REVISION-WARNING.
+           PERFORM 2110-READ-ADJUSTMENT.
+
+       2210-REVISIONS.
+           MOVE 'N' TO WS-VOID-SW.
+           MOVE ZERO TO WS-REVISION.
+           SET WS-CURRENT-VX TO VX.
+           PERFORM UNTIL END-OF-ADJUSTMENTS OR AJ-ID NOT = TRN-ID
+               PERFORM 2220-REVISE
+               PERFORM 2110-READ-ADJUSTMENT
+           END-PERFORM.
+           SET VX TO WS-CURRENT-VX.
+
+       2220-REVISE.
+           EVALUATE TRUE
+               WHEN AJ-RECEIVED > WS-CUTOFF
+                   MOVE 'W18' TO WS-EXC-CODE
+                   MOVE 'REVISION - AFTER CUTOFF' TO WS-EXC-TEXT
+               WHEN NOT TRN-SALE AND NOT TRN-REFUND
+                   MOVE 'W19' TO WS-EXC-CODE
+                   MOVE 'REVISION - INELIGIBLE TYPE' TO WS-EXC-TEXT
+               WHEN AJ-PREVIOUS NOT = WS-REVISION
+               WHEN AJ-NUMBER <= WS-REVISION
+                   MOVE 'W20' TO WS-EXC-CODE
+                   MOVE 'REVISION - STALE VERSION' TO WS-EXC-TEXT
+               WHEN AJ-OWNER NOT = TRN-VENUE
+                   MOVE 'W21' TO WS-EXC-CODE
+                   MOVE 'REVISION - WRONG OWNER' TO WS-EXC-TEXT
+               WHEN TICKET-VOID AND NOT AJ-REISSUE
+               WHEN NOT TICKET-VOID AND AJ-REISSUE
+               WHEN AJ-WITHDRAW AND
+                   (AJ-DEST NOT = AJ-OWNER OR AJ-QUANTITY NOT = 0
+                    OR AJ-AMOUNT NOT = 0)
+                   MOVE 'W22' TO WS-EXC-CODE
+                   MOVE 'REVISION - INVALID ACTION' TO WS-EXC-TEXT
+               WHEN AJ-WITHDRAW
+                   SET TICKET-VOID TO TRUE
+                   MOVE AJ-NUMBER TO WS-REVISION
+                   EXIT PARAGRAPH
+               WHEN OTHER
+                   PERFORM 2230-REBOOK
+                   EXIT PARAGRAPH
+           END-EVALUATE.
+           PERFORM 2240-REVISION-WARNING.
+
+       2230-REBOOK.
+           SEARCH ALL WS-VEN-ENTRY
+               AT END
+                   MOVE 'W23' TO WS-EXC-CODE
+                   MOVE 'REVISION - UNKNOWN VENUE' TO WS-EXC-TEXT
+                   PERFORM 2240-REVISION-WARNING
+                   EXIT PARAGRAPH
+               WHEN VT-ID (VX) = AJ-DEST
+                   CONTINUE
+           END-SEARCH.
+           IF TRN-SALE AND VT-CLOSED (VX)
+               MOVE 'W24' TO WS-EXC-CODE
+               MOVE 'REVISION - VENUE CLOSED' TO WS-EXC-TEXT
+               PERFORM 2240-REVISION-WARNING
+               EXIT PARAGRAPH
+           END-IF.
+           MOVE AJ-QUANTITY TO WS-REVISED-QTY.
+           MOVE AJ-AMOUNT TO WS-REVISED-AMT.
+           IF AJ-AMEND
+               ADD TRN-QTY TO WS-REVISED-QTY
+               ADD TRN-AMOUNT TO WS-REVISED-AMT
+           END-IF.
+           IF WS-REVISED-QTY < 1 OR WS-REVISED-QTY > 999 OR
+              FUNCTION ABS (WS-REVISED-AMT) > 9999999.99 OR
+              (TRN-SALE AND WS-REVISED-AMT < 0) OR
+              (TRN-REFUND AND WS-REVISED-AMT > 0)
+               MOVE 'W25' TO WS-EXC-CODE
+               MOVE 'REVISION - INVALID TOTALS' TO WS-EXC-TEXT
+               PERFORM 2240-REVISION-WARNING
+               EXIT PARAGRAPH
+           END-IF.
+           SET WS-CURRENT-VX TO VX.
+           MOVE AJ-DEST TO TRN-VENUE.
+           MOVE WS-REVISED-QTY TO TRN-QTY.
+           MOVE WS-REVISED-AMT TO TRN-AMOUNT.
+           MOVE AJ-NUMBER TO WS-REVISION.
+           MOVE 'N' TO WS-VOID-SW.
+
+       2240-REVISION-WARNING.
+           MOVE AJ-ID TO WS-EXC-ID.
+           MOVE AJ-OWNER TO WS-EXC-VENUE.
+           MOVE AJ-AMOUNT TO WS-ED-AMT-S.
+           MOVE WS-ED-AMT-S TO WS-EXC-AMT.
+           PERFORM 2950-WARN.

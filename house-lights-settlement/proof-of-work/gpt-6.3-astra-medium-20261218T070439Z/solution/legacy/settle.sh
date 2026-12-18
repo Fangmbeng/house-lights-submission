@@ -1,0 +1,27 @@
+#!/bin/sh
+set -e
+IN=$1
+OUT=$2
+HERE=$(cd "$(dirname "$0")" && pwd)
+WORK=$(mktemp -d)
+trap 'rm -rf "$WORK"' EXIT
+
+export DD_CTLFILE="$IN/CONTROL.DAT"
+export DD_VENUES="$IN/VENUES.DAT"
+export DD_FEEPLAN="$IN/FEEPLAN.DAT"
+export DD_TAXRATE="$IN/TAXRATE.DAT"
+export DD_CARRYIN="$IN/CARRY.DAT"
+export DD_ADVICE="$IN/ADVICE.DAT"
+export DD_RETURNS="$IN/RETURNS.DAT"
+export DD_ADJUST="$IN/ADJUST.DAT"
+export DD_ADJWORK="$WORK/ADJWORK.DAT"
+export DD_TRANS="$IN/TRANS.DAT"
+export DD_IDWORK="$WORK/IDWORK.DAT"
+export DD_STMTRPT="$OUT/STMT.RPT"
+export DD_PAYOUT="$OUT/PAYOUT.ACH"
+export DD_GLINTF="$OUT/GLINTF.DAT"
+export DD_CARRYOUT="$OUT/CARRY.NEW"
+export DD_EXCPRPT="$OUT/EXCEPT.RPT"
+export TMPDIR="$WORK"
+
+"$HERE/SETTLE"

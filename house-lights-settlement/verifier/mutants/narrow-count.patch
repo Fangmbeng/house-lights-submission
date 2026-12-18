@@ -1,0 +1,6 @@
+--- a/reference-solution/settle.py
++++ b/reference-solution/settle.py
+@@ -1357,2 +1357,3 @@
+     run.terminate(Path(argv[2]))
++    run.findings["count"] %= 2**64
+     (Path(argv[2]) / "RECOVERY.JSON").write_text(

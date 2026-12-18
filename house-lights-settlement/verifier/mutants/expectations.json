@@ -1,0 +1,165 @@
+{
+  "fixed-cutoff": {
+    "kind": "functional",
+    "expected": 99.8,
+    "failures": [
+      "h08-carry",
+      "h08-except",
+      "h08-glintf",
+      "h08-payout",
+      "h08-stmt"
+    ]
+  },
+  "reserve-penny": {
+    "kind": "functional",
+    "expected": 99.96,
+    "failures": [
+      "h03-carry"
+    ]
+  },
+  "oversized-workspace": {
+    "kind": "nonfunctional",
+    "expected": 97.0,
+    "failures": [
+      "l01-breaks",
+      "l01-carry",
+      "l01-choice",
+      "l01-count",
+      "l01-current",
+      "l01-damage",
+      "l01-except",
+      "l01-glintf",
+      "l01-original",
+      "l01-pairs",
+      "l01-payout",
+      "l01-publications",
+      "l01-receipts",
+      "l01-refunds",
+      "l01-risks",
+      "l01-stmt",
+      "l01-support",
+      "l02-breaks",
+      "l02-carry",
+      "l02-choice",
+      "l02-count",
+      "l02-current",
+      "l02-damage",
+      "l02-except",
+      "l02-glintf",
+      "l02-original",
+      "l02-pairs",
+      "l02-payout",
+      "l02-publications",
+      "l02-receipts",
+      "l02-refunds",
+      "l02-risks",
+      "l02-stmt",
+      "l02-support"
+    ]
+  },
+  "narrow-count": {
+    "kind": "functional",
+    "expected": 99.79,
+    "failures": [
+      "h07-count",
+      "h08-count",
+      "h09-count",
+      "h10-count",
+      "h11-count",
+      "h12-count",
+      "l01-count",
+      "l02-count",
+      "t01-count",
+      "t03-count",
+      "t04-count"
+    ]
+  },
+  "unsigned-reserve": {
+    "kind": "functional",
+    "expected": 98.58,
+    "failures": [
+      "b06-postings",
+      "b21-postings",
+      "j01-postings",
+      "j02-postings",
+      "j03-postings",
+      "j04-postings",
+      "j05-postings",
+      "j06-postings",
+      "j08-postings",
+      "j09-postings",
+      "j10-postings",
+      "r10-postings",
+      "s08-postings",
+      "s09-postings",
+      "t01-postings",
+      "t02-postings",
+      "t03-postings",
+      "t04-postings"
+    ]
+  },
+  "weighted-histories": {
+    "kind": "functional",
+    "expected": 99.26,
+    "failures": [
+      "j01-histories",
+      "j03-histories",
+      "j04-histories",
+      "j05-histories",
+      "j07-histories",
+      "j09-histories",
+      "j10-histories",
+      "r06-histories",
+      "s04-histories",
+      "t01-histories",
+      "t02-histories",
+      "t03-histories",
+      "t04-histories"
+    ]
+  },
+  "window-order": {
+    "kind": "functional",
+    "expected": 99.7,
+    "failures": [
+      "b21-window_errors",
+      "b28-window_errors",
+      "b29-window_errors",
+      "j01-window_errors",
+      "j02-window_errors",
+      "j08-window_errors",
+      "t01-window_errors",
+      "t02-window_errors",
+      "t03-window_errors",
+      "t04-window_errors"
+    ]
+  },
+  "return-order": {
+    "kind": "functional",
+    "expected": 96.4,
+    "failures": [
+      "r03-returns",
+      "r21-returns",
+      "r22-returns",
+      "r23-returns"
+    ]
+  },
+  "discard-closed-votes": {
+    "kind": "functional",
+    "expected": 99.84,
+    "failures": [
+      "j01-prior_count",
+      "j03-prior_count",
+      "j04-prior_count",
+      "j05-prior_count",
+      "j07-prior_count",
+      "j09-prior_count",
+      "j10-prior_count",
+      "r06-prior_count",
+      "s04-prior_count",
+      "t01-prior_count",
+      "t02-prior_count",
+      "t03-prior_count",
+      "t04-prior_count"
+    ]
+  }
+}

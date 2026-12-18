@@ -1,0 +1,7 @@
+schema_version = "1"
+
+[setup]
+commands = []
+
+[run]
+command = "python3 settle.py INPUT_DIR OUTPUT_DIR"

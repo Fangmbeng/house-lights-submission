@@ -1,0 +1,18 @@
+{
+  "task": "house-lights-settlement",
+  "task_version": 15,
+  "task_sha256": "09434b64315be73ddfd340b979ed7f5d798ddda7a36e1ee2d5e99909be8e23b0",
+  "image": "house-lights-settlement-verifier:v15",
+  "score": 99.79,
+  "candidate_sha256": {
+    "bank.py": "9baa5f7f62fc53b05025ef055c7e2f753debf28c7339eb4a5f8f57d9192f6d5a",
+    "config.toml": "15720cfc65ac663edc0b419c0feaea3df0121bb6dcd410cabdebda935712f52c",
+    "ghost.py": "f5e54258a24deba631a22ad2738a69c6c1948d40dba9604eb280ad617029d963",
+    "joint.py": "ae6c07047967582033f5fb3b8be6e9e1dba3a1d935796b307e9dd205282add15",
+    "recovery.py": "1e225f0bc3db90282b1208143e1f3f239e491cb17dba91004cc859f3dc55e738",
+    "rolling.py": "1f83a2ad1fade3086b13b6956b7457ee7c2b33c956668ba308c72bcb681a3bf4",
+    "series.py": "7f4471645e77c8bc26147e135b6578593c1b3b1e333c9171b4fcaf8e91f90ca2",
+    "settle.py": "b4bbb6573b674033ce61191f8d01ae4f6aa567865b6eba8e22e018b26aee1545",
+    "slips.py": "52ffc5ab43c00b0bcffa5813b903934f2aa0d0969d4cdd974a587435dad756d7"
+  }
+}
